@@ -11,5 +11,241 @@
     "templates",
     "sandboxes",
     "plugins"
+  ],
+  "items": [
+    {
+      "name": "Spec-Driven Development",
+      "path": "skills/agent-skills/spec-driven-development/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/addyosmani/agent-skills",
+      "source_file": "skills/spec-driven-development/SKILL.md",
+      "version": {
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "date": "2026-12-03"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Phase 00–03: discovery, specification, planning and task decomposition"
+    },
+    {
+      "name": "Test-Driven Development",
+      "path": "skills/agent-skills/test-driven-development/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/addyosmani/agent-skills",
+      "source_file": "skills/test-driven-development/SKILL.md",
+      "version": {
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "date": "2026-12-03"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Implementation and verification phases"
+    },
+    {
+      "name": "Code Review and Quality",
+      "path": "skills/agent-skills/code-review-and-quality/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/addyosmani/agent-skills",
+      "source_file": "skills/code-review-and-quality/SKILL.md",
+      "version": {
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "date": "2026-12-03"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Quality gates, pre-merge review and release readiness"
+    },
+    {
+      "name": "Accessibility Engineering",
+      "path": "skills/agent-skills/accessibility-engineering/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/addyosmani/agent-skills",
+      "source_file": "skills/accessibility-engineering/SKILL.md",
+      "version": {
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "date": "2026-12-03"
+      },
+      "license": "MIT",
+      "orchestration_stage": "UX/UI verification and pre-release accessibility audit"
+    },
+    {
+      "name": "Context7 Plugin Documentation",
+      "path": "mcps/context7/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/upstash/context7",
+      "source_file": "plugins/agent-plugins/context7/README.md",
+      "version": {
+        "commit": "bd79dd99ee929d0dacd0265d69255c8955529b11",
+        "date": "2026-12-11"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Documentation lookup during discovery, implementation and verification"
+    },
+    {
+      "name": "Context7 MCP Configuration",
+      "path": "mcps/context7/MCP_CONFIGURATION.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/upstash/context7",
+      "source_file": "plugins/agent-plugins/context7/mcp.json",
+      "version": {
+        "commit": "bd79dd99ee929d0dacd0265d69255c8955529b11",
+        "date": "2026-12-11"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Current library/API documentation lookup across discovery, implementation and verification"
+    },
+    {
+      "name": "Graphify Documentation",
+      "path": "mcps/graphify/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "README.md",
+      "version": {
+        "commit": "464e551a0dea57f821965c5b2085ab0aa99dfc53",
+        "date": "2026-12-12"
+      },
+      "license": "Apache-2.0 (repository; legacy portions may remain MIT)",
+      "orchestration_stage": "Repository discovery, architecture comprehension and codebase context during implementation"
+    },
+    {
+      "name": "Graphify Configuration Reference",
+      "path": "mcps/graphify/CONFIGURATION.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "README.md",
+      "version": {
+        "commit": "464e551a0dea57f821965c5b2085ab0aa99dfc53",
+        "date": "2026-12-12"
+      },
+      "license": "Apache-2.0 (repository; legacy portions may remain MIT)",
+      "orchestration_stage": "Repository discovery and architecture/codebase context during implementation"
+    },
+    {
+      "name": "Strix Agent Documentation",
+      "path": "agents/strix/README.md",
+      "section": "agents",
+      "source_repository": "https://github.com/usestrix/strix",
+      "source_file": "README.md",
+      "version": {
+        "commit": "0ac7e0ee646a00a29edbd771ef265141e39dc207",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Security verification phase; only for explicitly authorized targets"
+    },
+    {
+      "name": "Strix Root/Subagent System Prompt",
+      "path": "agents/strix/system_prompt.jinja",
+      "section": "agents",
+      "source_repository": "https://github.com/usestrix/strix",
+      "source_file": "strix/agents/prompts/system_prompt.jinja",
+      "version": {
+        "commit": "0ac7e0ee646a00a29edbd771ef265141e39dc207",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Security assessment orchestration and delegated validation; authorization/scope gates apply"
+    },
+    {
+      "name": "MCP Filesystem Server Documentation",
+      "path": "mcps/reference-servers/filesystem/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "CC-BY-4.0 (documentation)",
+      "orchestration_stage": "Local workspace/file access during implementation"
+    },
+    {
+      "name": "MCP Filesystem Configuration",
+      "path": "mcps/reference-servers/filesystem/MCP_CONFIGURATION.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "CC-BY-4.0 (documentation)",
+      "orchestration_stage": "Implementation workspace file access with explicit allowed-directory boundaries"
+    },
+    {
+      "name": "MCP Git Server Documentation",
+      "path": "mcps/reference-servers/git/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Repository inspection and controlled Git operations"
+    },
+    {
+      "name": "MCP Git Configuration",
+      "path": "mcps/reference-servers/git/MCP_CONFIGURATION.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Repository inspection and controlled Git operations; enforce --repository confinement"
+    },
+    {
+      "name": "MCP Fetch Server Documentation",
+      "path": "mcps/reference-servers/fetch/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT",
+      "orchestration_stage": "External documentation and research retrieval"
+    },
+    {
+      "name": "MCP Fetch Configuration",
+      "path": "mcps/reference-servers/fetch/MCP_CONFIGURATION.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT",
+      "orchestration_stage": "External documentation and research retrieval; keep SSRF/private-address protections enabled"
+    },
+    {
+      "name": "MCP Memory Server Documentation",
+      "path": "mcps/reference-servers/memory/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/memory/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "CC-BY-4.0 (documentation)",
+      "orchestration_stage": "Persistent agent knowledge/context storage when explicitly enabled"
+    },
+    {
+      "name": "MCP Memory Configuration",
+      "path": "mcps/reference-servers/memory/MCP_CONFIGURATION.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/memory/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "CC-BY-4.0 (documentation)",
+      "orchestration_stage": "Persistent agent knowledge/context storage when explicitly enabled"
+    }
   ]
 }
