@@ -92,10 +92,24 @@ jobs:
                   raise AssertionError(f"{name} returned isError: {text_content(result)}")
               return {"tool": name, "response": text_content(result)}
 
+          def captured_text(stream):
+              stream.flush()
+              stream.seek(0)
+              value = stream.read()
+              stream.seek(0, 2)
+              return value
+
           class TeeReadStream:
               def __init__(self, stream, capture):
                   self.stream = stream
                   self.capture = capture
+
+              async def __aenter__(self):
+                  await self.stream.__aenter__()
+                  return self
+
+              async def __aexit__(self, exc_type, exc, tb):
+                  return await self.stream.__aexit__(exc_type, exc, tb)
 
               async def receive(self):
                   item = await self.stream.receive()
@@ -137,8 +151,8 @@ jobs:
                       "server": name,
                       "status": "PASS",
                       "command": command,
-                      "stdout": stdout_capture.getvalue(),
-                      "stderr": stderr_capture.getvalue(),
+                      "stdout": captured_text(stdout_capture),
+                      "stderr": captured_text(stderr_capture),
                       "error": None,
                       "snapshot": snapshot,
                   })
@@ -149,15 +163,15 @@ jobs:
                   print(f"[{name}] FULL TRACEBACK (including nested ExceptionGroup exceptions):", file=sys.stderr, flush=True)
                   print(error_text, file=sys.stderr, flush=True)
                   print(f"[{name}] SERVER STDOUT / MCP PROTOCOL BYTES BEFORE FAILURE:", file=sys.stderr, flush=True)
-                  print(stdout_capture.getvalue(), file=sys.stderr, flush=True)
+                  print(captured_text(stdout_capture), file=sys.stderr, flush=True)
                   print(f"[{name}] SERVER STDERR BEFORE FAILURE:", file=sys.stderr, flush=True)
-                  print(stderr_capture.getvalue(), file=sys.stderr, flush=True)
+                  print(captured_text(stderr_capture), file=sys.stderr, flush=True)
                   RESULTS.append({
                       "server": name,
                       "status": "FAIL",
                       "command": [params.command, *(params.args or [])] if params else None,
-                      "stdout": stdout_capture.getvalue(),
-                      "stderr": stderr_capture.getvalue(),
+                      "stdout": captured_text(stdout_capture),
+                      "stderr": captured_text(stderr_capture),
                       "error": error_text,
                       "snapshot": None,
                   })
