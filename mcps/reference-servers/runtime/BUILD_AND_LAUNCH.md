@@ -71,3 +71,9 @@ Retain upstream private-address and SSRF protections. Do not enable private-IP a
 The parent directories `filesystem`, `git`, `fetch` and `memory` also retain the upstream documentation and client launch examples. The files in this `runtime` tree are the vendored source package inputs; generated `dist` output and installed dependencies are deliberately not committed.
 
 No build or runtime execution was performed during this source transfer. The instructions above describe the commands for the downstream builder/operator to execute and verify.
+
+## Reproducibility and test-scope notes
+
+- The vendored Filesystem and Memory package directories do not include an upstream `package-lock.json`. Until a reviewed lockfile is generated and committed for each package, `npm install` resolves dependency ranges at install time and is not equivalent to a locked, repeatable install. A downstream integration should generate and review package lockfiles, then use `npm ci` for reproducible builds.
+- The imported runtime intentionally excludes upstream test suites and fixtures. The package manifests may expose test scripts, but the selected vendored tree does not contain the upstream tests needed to execute the full upstream test suite. Do not interpret a successful compile as a passing upstream test suite.
+- Python Git and Fetch retain their upstream `uv.lock` files; use `uv sync --locked` as shown above.
