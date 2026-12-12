@@ -16,3 +16,15 @@ The official README uses `uvx` to run the published Python package. Keep private
 ```
 
 This invokes the official published package; the vendored folder contains upstream documentation and launch configuration, not a local copy of runtime source.
+
+
+## Local vendored runtime
+
+The production source is also included at `mcps/reference-servers/runtime/src/fetch`. With Python 3.11.5+ and uv, run:
+
+```bash
+uv sync --locked --no-dev
+uv run mcp-server-fetch
+```
+
+Keep upstream private-address, SSRF, URL/host allowlist and resource-limit protections enabled.
