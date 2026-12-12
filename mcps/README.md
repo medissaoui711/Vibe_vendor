@@ -1,3 +1,33 @@
-# MCPs
+# Model Context Protocol (MCP)
 
-Curated Model Context Protocol servers, tools, and integrations.
+## ما هو هذا القسم؟
+يجمع هذا القسم MCP servers وملفات إعدادها ومراجع التكامل، بما يسمح للأدوات والوكلاء بالتواصل عبر Model Context Protocol. يوجد هنا أيضاً runtime source منتقى لبعض الخوادم، مع فصل وثائق التشغيل والاختبار عن ملفات المصدر المنقولة.
+
+## ماذا يوجد فيه؟
+- `context7/` — README وMCP configuration وSkill لتكامل Context7.
+- `firecrawl-mcp-server/skills.ts` — ملف Skills/تكامل مرتبط بخادم Firecrawl.
+- `graphify/` — README وملف Configuration لتكامل Graphify.
+- `playwright-mcp/` — وثائق Playwright MCP.
+- `reference-servers/` — وثائق إعداد Fetch وFilesystem وGit وMemory، وملفا `TEST_SCOPE.md` و`TEST_RESULT.md`، وتعليمات `runtime/BUILD_AND_LAUNCH.md`.
+- `reference-servers/runtime/` — ملفات Runtime منتقاة لخوادم Fetch وFilesystem وGit وMemory، مع ملفات المصدر والاعتماديات وLockfiles والتراخيص الأصلية.
+
+## ماذا لا نضع فيه؟
+- لا تضع API keys أو Tokens أو credentials أو URLs خاصة تحتوي بيانات دخول.
+- لا تضع خوادم غير موثقة المصدر أو غير مفحوصة الترخيص.
+- لا تضع ملفات تشغيل أو إعدادات تتطلب صلاحيات أوسع من المصرح بها دون توثيق.
+- لا تستبدل أو تعدّل محتوى ملفات المصدر المنقولة ضمن مهام التوثيق.
+
+## كيف يُستعمل في الأوركسترا؟
+يُستخدم في PLAN لاختيار الأدوات والتكاملات، وفي BUILD لربط MCP servers ضمن صلاحيات محددة، وفي VERIFY لاختبار بدء التشغيل واكتشاف الأدوات والعمليات المسموح بها، وفي REVIEW لفحص حدود الوصول. أما SHIP فيتطلب تثبيتاً وإعداداً موثقين ومراجعة أمنية.
+مثال: عندما يريد المستخدم اختبار وصول آمن إلى ملفات مساحة عمل، تسحب الأوركسترا إعدادات ووثائق `reference-servers/filesystem/` وتراجع نطاق الاختبار في `reference-servers/TEST_SCOPE.md`.
+
+## كيف أضيف إليه ملفاً جديداً؟
+1. حدّد MCP server أو integration المراد إضافته، ووثّق وظيفته وحدود صلاحياته.
+2. سجّل مستودع المصدر والمسار الأصلي ونسخة المصدر أو commit SHA.
+3. افحص الترخيص والاعتماديات وممارسات التعامل مع الشبكة والملفات والأسرار.
+4. ضع الملفات ضمن مجلد مستقل باسم المصدر أو المشروع، مع الحفاظ على محتوى المصدر المنقول.
+5. افصل configuration عن الأسرار؛ استخدم placeholders ومتغيرات بيئة ولا تحفظ بيانات اعتماد.
+6. أضف سجل المصدر والنسخة والترخيص إلى `registry.json` و`SOURCES.md`، واحفظ ملف الترخيص الأصلي.
+
+## المصادر والتراخيص
+التراخيص الأصلية محفوظة في `licenses/<source-id>/LICENSE`، والسجل الكامل للمصادر والمسارات والنسخ والتراخيص موجود في `registry.json` و`SOURCES.md`. راجع كذلك وثائق المصدر الأصلية قبل تفعيل أي MCP server.
