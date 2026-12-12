@@ -1342,6 +1342,19 @@
       "orchestration_stage": "Filesystem runtime redistribution and attribution terms."
     },
     {
+      "name": "Filesystem npm dependency lock",
+      "path": "mcps/reference-servers/runtime/src/filesystem/package-lock.json",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "package-lock.json (dependency graph subset for src/filesystem)",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Generated dependency lock metadata; dependency licenses are recorded in lock entries",
+      "orchestration_stage": "Reproducible installation of the vendored Filesystem MCP runtime"
+    },
+    {
       "name": "Filesystem build metadata: package.json",
       "path": "mcps/reference-servers/runtime/src/filesystem/package.json",
       "section": "mcps",
@@ -1602,6 +1615,19 @@
       "orchestration_stage": "Memory runtime redistribution and attribution terms."
     },
     {
+      "name": "Memory npm dependency lock",
+      "path": "mcps/reference-servers/runtime/src/memory/package-lock.json",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "package-lock.json (dependency graph subset for src/memory)",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Generated dependency lock metadata; dependency licenses are recorded in lock entries",
+      "orchestration_stage": "Reproducible installation of the vendored Memory MCP runtime"
+    },
+    {
       "name": "Memory build metadata: package.json",
       "path": "mcps/reference-servers/runtime/src/memory/package.json",
       "section": "mcps",
@@ -1652,6 +1678,32 @@
       },
       "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
       "orchestration_stage": "Shared TypeScript compilation for Filesystem and Memory runtime packages."
+    },
+    {
+      "name": "MCP reference servers IVA-004 test results",
+      "path": "mcps/reference-servers/TEST_RESULT.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "mcps/reference-servers/TEST_RESULT.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored documentation",
+      "orchestration_stage": "IVA-004 bounded smoke-test execution record; all server tests blocked by runtime environment prerequisites."
+    },
+    {
+      "name": "MCP reference servers IVA-003 test scope",
+      "path": "mcps/reference-servers/TEST_SCOPE.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "mcps/reference-servers/TEST_SCOPE.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored documentation",
+      "orchestration_stage": "IVA-003 test-scope definition and handoff; execution deferred to IVA-004."
     },
     {
       "name": "README",
@@ -2380,45 +2432,6 @@
       },
       "license": "Project-authored",
       "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
-    },
-    {
-      "name": "Filesystem npm dependency lock",
-      "path": "mcps/reference-servers/runtime/src/filesystem/package-lock.json",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "package-lock.json (dependency graph subset for src/filesystem)",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Generated dependency lock metadata; dependency licenses are recorded in lock entries",
-      "orchestration_stage": "Reproducible installation of the vendored Filesystem MCP runtime"
-    },
-    {
-      "name": "Memory npm dependency lock",
-      "path": "mcps/reference-servers/runtime/src/memory/package-lock.json",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "package-lock.json (dependency graph subset for src/memory)",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Generated dependency lock metadata; dependency licenses are recorded in lock entries",
-      "orchestration_stage": "Reproducible installation of the vendored Memory MCP runtime"
-    },
-    {
-      "name": "MCP reference servers IVA-003 test scope",
-      "path": "mcps/reference-servers/TEST_SCOPE.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
-      "source_file": "mcps/reference-servers/TEST_SCOPE.md",
-      "version": {
-        "commit": "working-tree",
-        "date": "2026-12-13"
-      },
-      "license": "Project-authored documentation",
-      "orchestration_stage": "IVA-003 test-scope definition and handoff; execution deferred to IVA-004."
     }
   ],
   "import_batch": {
