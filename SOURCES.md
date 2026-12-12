@@ -41,3 +41,73 @@ Policy: curated reusable files only; original file contents are retained unchang
 - `mods/` remains reserved for future internal work.
 - No project source files were edited. This is a curated file copy, not a GitHub Fork and not a complete mirror.
 - Files with dependencies were selected only where their related reference files were also included, or where the source file is self-contained. A source file's presence does not imply that its original project dependencies have been installed or tested here.
+
+
+## Additional runtime source import — 2026-12-13 (default branch: main)
+
+The selected production runtime files for the four MCP servers were copied from the pinned upstream commit `172e0d52ae4add9ce7bbade3bfa842fce34157ce` (2026-12-11). Every imported file carries its source path, pinned commit/date and applicable license in a leading comment or a format-safe provenance field. The original upstream transition license is retained at `licenses/modelcontextprotocol-servers/LICENSE`; package-level copies are also retained beside each runtime package.
+
+### Filesystem runtime
+
+- `src/filesystem/index.ts` → `mcps/reference-servers/runtime/src/filesystem/index.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/server.ts` → `mcps/reference-servers/runtime/src/filesystem/server.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/lib.ts` → `mcps/reference-servers/runtime/src/filesystem/lib.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/http.ts` → `mcps/reference-servers/runtime/src/filesystem/http.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/version.ts` → `mcps/reference-servers/runtime/src/filesystem/version.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/path-utils.ts` → `mcps/reference-servers/runtime/src/filesystem/path-utils.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/roots-utils.ts` → `mcps/reference-servers/runtime/src/filesystem/roots-utils.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/file-resources.ts` → `mcps/reference-servers/runtime/src/filesystem/file-resources.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/path-validation.ts` → `mcps/reference-servers/runtime/src/filesystem/path-validation.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/pinned-directory.ts` → `mcps/reference-servers/runtime/src/filesystem/pinned-directory.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/allowed-directories.ts` → `mcps/reference-servers/runtime/src/filesystem/allowed-directories.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/read-only-directories.ts` → `mcps/reference-servers/runtime/src/filesystem/read-only-directories.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/package.json` → `mcps/reference-servers/runtime/src/filesystem/package.json` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/filesystem/tsconfig.json` → `mcps/reference-servers/runtime/src/filesystem/tsconfig.json` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `LICENSE` → `mcps/reference-servers/runtime/src/filesystem/LICENSE` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT.
+
+### Memory runtime
+
+- `src/memory/index.ts` → `mcps/reference-servers/runtime/src/memory/index.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/memory/http.ts` → `mcps/reference-servers/runtime/src/memory/http.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/memory/version.ts` → `mcps/reference-servers/runtime/src/memory/version.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/memory/package.json` → `mcps/reference-servers/runtime/src/memory/package.json` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `src/memory/tsconfig.json` → `mcps/reference-servers/runtime/src/memory/tsconfig.json` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `LICENSE` → `mcps/reference-servers/runtime/src/memory/LICENSE` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT.
+
+### Git runtime
+
+- `src/git/src/mcp_server_git/server.py` → `mcps/reference-servers/runtime/src/git/src/mcp_server_git/server.py` — MIT (declared by upstream package metadata).
+- `src/git/src/mcp_server_git/__init__.py` → `mcps/reference-servers/runtime/src/git/src/mcp_server_git/__init__.py` — MIT (declared by upstream package metadata).
+- `src/git/src/mcp_server_git/__main__.py` → `mcps/reference-servers/runtime/src/git/src/mcp_server_git/__main__.py` — MIT (declared by upstream package metadata).
+- `src/git/src/mcp_server_git/transport.py` → `mcps/reference-servers/runtime/src/git/src/mcp_server_git/transport.py` — MIT (declared by upstream package metadata).
+- `src/git/pyproject.toml` → `mcps/reference-servers/runtime/src/git/pyproject.toml` — MIT (declared by upstream package metadata).
+- `src/git/uv.lock` → `mcps/reference-servers/runtime/src/git/uv.lock` — MIT (declared by upstream package metadata).
+- `src/git/README.md` → `mcps/reference-servers/runtime/src/git/README.md` — CC-BY-4.0 (documentation).
+- `LICENSE` → `mcps/reference-servers/runtime/src/git/LICENSE` — Upstream transition notice; original MIT contributions remain under MIT.
+
+### Fetch runtime
+
+- `src/fetch/src/mcp_server_fetch/server.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/server.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/title.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/title.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/mathml.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/mathml.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/memory.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/memory.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/pinning.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/pinning.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/timeout.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/timeout.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/simplify.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/simplify.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/__main__.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__main__.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/__init__.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__init__.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/allowlist.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/allowlist.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/transport.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/transport.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/concurrency.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/concurrency.py` — MIT (declared by upstream package metadata).
+- `src/fetch/src/mcp_server_fetch/readability_js.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/readability_js.py` — MIT (declared by upstream package metadata).
+- `src/fetch/pyproject.toml` → `mcps/reference-servers/runtime/src/fetch/pyproject.toml` — MIT (declared by upstream package metadata).
+- `src/fetch/uv.lock` → `mcps/reference-servers/runtime/src/fetch/uv.lock` — MIT (declared by upstream package metadata).
+- `src/fetch/README.md` → `mcps/reference-servers/runtime/src/fetch/README.md` — CC-BY-4.0 (documentation).
+- `LICENSE` → `mcps/reference-servers/runtime/src/fetch/LICENSE` — Upstream transition notice; original MIT contributions remain under MIT.
+
+### Shared runtime
+
+- `tsconfig.json` → `mcps/reference-servers/runtime/tsconfig.json` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
+- `Authored in Vibe_vendor; documents upstream pinned runtime` → `mcps/reference-servers/runtime/BUILD_AND_LAUNCH.md` — Project-authored documentation.
+
+Excluded from this runtime import: upstream tests, test fixtures, `node_modules`, `dist`, `.git`, Docker build artifacts, CI scripts, and all unrelated MCP servers. Runtime dependencies are represented by the selected package manifests and lockfiles. No package build or server execution was performed during transfer.
