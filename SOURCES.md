@@ -3,7 +3,7 @@
 Inventory scope: every tracked Git blob in the repository's `main` tree, including project documentation, registry/ledger metadata, imported reusable assets, and retained license texts.
 This file is maintained as a one-row-per-file ledger. `registry.json` contains the matching machine-readable path inventory.
 
-Inventory snapshot: 2026-12-13. Expected tracked file count: 184.
+Inventory snapshot: 2026-12-13. Expected tracked file count: 185.
 
 | Repository path | Section | Source repository | Original source file | Pinned commit | Pinned date | License / status |
 |---|---|---|---|---|---|---|
@@ -77,6 +77,7 @@ Inventory snapshot: 2026-12-13. Expected tracked file count: 184.
 | mcps/graphify/README.md | mcps | https://github.com/Graphify-Labs/graphify | README.md | 464e551a0dea57f821965c5b2085ab0aa99dfc53 | 2026-12-12 | Apache-2.0 (repository; legacy portions may remain MIT) |
 | mcps/playwright-mcp/README.md | mcps | https://github.com/microsoft/playwright-mcp | README.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
 | mcps/README.md | mcps | https://github.com/medissaoui711/Vibe_vendor | mcps/README.md | working-tree | 2026-12-13 | Project-authored |
+| mcps/reference-servers/TEST_SCOPE.md | mcps | https://github.com/medissaoui711/Vibe_vendor | mcps/reference-servers/TEST_SCOPE.md | working-tree | 2026-12-13 | Project-authored documentation |
 | mcps/reference-servers/fetch/MCP_CONFIGURATION.md | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT |
 | mcps/reference-servers/fetch/README.md | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT |
 | mcps/reference-servers/filesystem/MCP_CONFIGURATION.md | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | CC-BY-4.0 (documentation) |
@@ -198,4 +199,4 @@ Historical attribution records did not preserve exact upstream commit SHAs or da
 
 Project-authored repository metadata files are attributed to this repository and marked `working-tree` at this inventory snapshot.
 
-Imported upstream runtime source files were not modified. Two npm package-lock.json files were generated from the pinned upstream monorepo lockfile for the vendored Filesystem and Memory packages. No build or runtime test was run.
+Imported upstream runtime source files were not modified. Two npm package-lock.json files were generated from the pinned upstream monorepo lockfile for the vendored Filesystem and Memory packages. IVA-003 added the project-authored MCP test-scope document; no build or runtime test was run.
