@@ -88,7 +88,7 @@ jobs:
 
           async def call(session, name, arguments):
               result = await session.call_tool(name, arguments)
-              if result.isError:
+              if result.is_error:
                   raise AssertionError(f"{name} returned isError: {text_content(result)}")
               return {"tool": name, "response": text_content(result)}
 
