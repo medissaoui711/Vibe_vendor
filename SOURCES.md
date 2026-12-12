@@ -3,7 +3,7 @@
 Inventory scope: every tracked Git blob in the repository's `main` tree, including project documentation, registry/ledger metadata, imported reusable assets, and retained license texts.
 This file is maintained as a one-row-per-file ledger. `registry.json` contains the matching machine-readable path inventory.
 
-Inventory snapshot: 2026-12-13. Expected tracked file count: 182.
+Inventory snapshot: 2026-12-13. Expected tracked file count: 184.
 
 | Repository path | Section | Source repository | Original source file | Pinned commit | Pinned date | License / status |
 |---|---|---|---|---|---|---|
@@ -110,6 +110,7 @@ Inventory snapshot: 2026-12-13. Expected tracked file count: 182.
 | mcps/reference-servers/runtime/src/filesystem/lib.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/lib.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/filesystem/LICENSE | mcps | https://github.com/modelcontextprotocol/servers | LICENSE | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT |
 | mcps/reference-servers/runtime/src/filesystem/package.json | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/package.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/package-lock.json | mcps | https://github.com/modelcontextprotocol/servers | package-lock.json (dependency graph subset for src/filesystem) | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Generated lock metadata; dependency licenses are recorded in lock entries |
 | mcps/reference-servers/runtime/src/filesystem/path-utils.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/path-utils.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/filesystem/path-validation.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/path-validation.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/filesystem/pinned-directory.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/pinned-directory.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
@@ -130,6 +131,7 @@ Inventory snapshot: 2026-12-13. Expected tracked file count: 182.
 | mcps/reference-servers/runtime/src/memory/index.ts | mcps | https://github.com/modelcontextprotocol/servers | src/memory/index.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/memory/LICENSE | mcps | https://github.com/modelcontextprotocol/servers | LICENSE | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT |
 | mcps/reference-servers/runtime/src/memory/package.json | mcps | https://github.com/modelcontextprotocol/servers | src/memory/package.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/memory/package-lock.json | mcps | https://github.com/modelcontextprotocol/servers | package-lock.json (dependency graph subset for src/memory) | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Generated lock metadata; dependency licenses are recorded in lock entries |
 | mcps/reference-servers/runtime/src/memory/tsconfig.json | mcps | https://github.com/modelcontextprotocol/servers | src/memory/tsconfig.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/memory/version.ts | mcps | https://github.com/modelcontextprotocol/servers | src/memory/version.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/tsconfig.json | mcps | https://github.com/modelcontextprotocol/servers | tsconfig.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
@@ -196,4 +198,4 @@ Historical attribution records did not preserve exact upstream commit SHAs or da
 
 Project-authored repository metadata files are attributed to this repository and marked `working-tree` at this inventory snapshot.
 
-Files copied from upstream repositories were not modified during this reconciliation. No build or test was run.
+Imported upstream runtime source files were not modified. Two npm package-lock.json files were generated from the pinned upstream monorepo lockfile for the vendored Filesystem and Memory packages. No build or runtime test was run.
