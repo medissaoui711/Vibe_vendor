@@ -4,6 +4,8 @@ Import batch: 2026-12-12
 Target branch: `curated-import-2026-12-12`  
 Policy: curated reusable files only; original file contents are retained unchanged. Each source's original license is stored under `licenses/<source-id>/LICENSE`. The source path and destination path are recorded below.
 
+> **Inventory reconciliation note (2026-12-13):** This file retains the historical 2026-12-12 import ledger above. Subsequent curated imports were appended in separate sections. The current machine-readable registration contains 66 unique paths in `registry.json`; the historical ledger and the current registry have not yet been fully reconciled item-by-item. Treat this as a documented inventory gap: a path listed in either record must be checked against the repository tree before assuming it is present or absent. New imports must update both records in the same change.
+
 | Source repository | License | Imported source paths → destination paths |
 |---|---|---|
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `agents/security-auditor.md` → `agents/addyosmani-agent-skills/agents/security-auditor.md`; `agents/code-reviewer.md` → `agents/addyosmani-agent-skills/agents/code-reviewer.md`; `commands/review.toml` → `commands/addyosmani-agent-skills/commands/review.toml`; `commands/test.toml` → `commands/addyosmani-agent-skills/commands/test.toml`. |
