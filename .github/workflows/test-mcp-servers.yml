@@ -1,0 +1,282 @@
+name: MCP Reference Servers Smoke Tests
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: iva-004-mcp-smoke-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  smoke:
+    name: IVA-004 bounded MCP smoke tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout Vibe_vendor
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: |
+            mcps/reference-servers/runtime/src/filesystem/package-lock.json
+            mcps/reference-servers/runtime/src/memory/package-lock.json
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: |
+            mcps/reference-servers/runtime/src/git/uv.lock
+            mcps/reference-servers/runtime/src/fetch/uv.lock
+
+      - name: Install and build Filesystem with npm ci
+        working-directory: mcps/reference-servers/runtime/src/filesystem
+        run: npm ci
+
+      - name: Install and build Memory with npm ci
+        working-directory: mcps/reference-servers/runtime/src/memory
+        run: npm ci
+
+      - name: Synchronize locked Git Python environment
+        working-directory: mcps/reference-servers/runtime/src/git
+        run: uv sync --locked --no-dev
+
+      - name: Synchronize locked Fetch Python environment
+        working-directory: mcps/reference-servers/runtime/src/fetch
+        run: uv sync --locked --no-dev
+
+      - name: Prepare isolated MCP smoke harness
+        shell: bash
+        run: |
+          cat > "$RUNNER_TEMP/iva004_mcp_smoke.py" <<'PY'
+          import asyncio
+          import json
+          import os
+          import subprocess
+          import tempfile
+          from pathlib import Path
+
+          from mcp import ClientSession, StdioServerParameters
+          from mcp.client.stdio import stdio_client
+
+          ROOT = Path(os.environ["GITHUB_WORKSPACE"])
+          RUNTIME = ROOT / "mcps/reference-servers/runtime/src"
+          RESULTS = []
+
+          def text_content(result):
+              return chr(10).join(
+                  getattr(item, "text", str(item)) for item in (result.content or [])
+              )
+
+          async def call(session, name, arguments):
+              result = await session.call_tool(name, arguments)
+              if result.isError:
+                  raise AssertionError(f"{name} returned isError: {text_content(result)}")
+              return {"tool": name, "response": text_content(result)}
+
+          async def execute_server(params, expected_tools, operation):
+              async with stdio_client(params) as (read_stream, write_stream):
+                  async with ClientSession(read_stream, write_stream) as session:
+                      await session.initialize()
+                      listed = await session.list_tools()
+                      names = [tool.name for tool in listed.tools]
+                      missing = [name for name in expected_tools if name not in names]
+                      if missing:
+                          raise AssertionError(
+                              f"Missing expected tools {missing}; advertised tools: {names}"
+                          )
+                      snapshot = {"tools": names}
+                      if operation is not None:
+                          snapshot["operation"] = await operation(session)
+                      return snapshot
+
+          async def record(name, factory):
+              cleanup = None
+              try:
+                  params, expected_tools, operation, cleanup = factory()
+                  snapshot = await execute_server(params, expected_tools, operation)
+                  RESULTS.append({
+                      "server": name,
+                      "status": "PASS",
+                      "error": None,
+                      "snapshot": snapshot,
+                  })
+              except Exception as exc:
+                  RESULTS.append({
+                      "server": name,
+                      "status": "FAIL",
+                      "error": f"{type(exc).__name__}: {exc}",
+                      "snapshot": None,
+                  })
+              finally:
+                  if cleanup is not None:
+                      cleanup()
+
+          def filesystem_factory():
+              temp = tempfile.TemporaryDirectory(prefix="iva004-filesystem-")
+              fixture = Path(temp.name)
+              sentinel = "iva004-read-only-sentinel.txt"
+              (fixture / sentinel).write_text("synthetic fixture", encoding="utf-8")
+              params = StdioServerParameters(
+                  command="node",
+                  args=[str(RUNTIME / "filesystem/dist/index.js"), str(fixture)],
+                  env=os.environ.copy(),
+              )
+              async def operation(session):
+                  response = await call(
+                      session, "list_directory", {"path": str(fixture)}
+                  )
+                  if sentinel not in response["response"]:
+                      raise AssertionError(
+                          f"Sentinel missing from list_directory response: {response['response']}"
+                      )
+                  return response
+              return params, ["list_directory"], operation, temp.cleanup
+
+          def memory_factory():
+              temp = tempfile.TemporaryDirectory(prefix="iva004-memory-")
+              memory_file = Path(temp.name) / "memory.jsonl"
+              env = os.environ.copy()
+              env["MEMORY_FILE_PATH"] = str(memory_file)
+              params = StdioServerParameters(
+                  command="node",
+                  args=[str(RUNTIME / "memory/dist/index.js")],
+                  env=env,
+              )
+              entity_name = "iva004-actions-smoke-entity"
+              observation = "synthetic smoke-test observation; no personal data"
+              async def operation(session):
+                  await call(session, "create_entities", {
+                      "entities": [{
+                          "name": entity_name,
+                          "entityType": "iva004_test_fixture",
+                          "observations": [observation],
+                      }]
+                  })
+                  opened = await call(session, "open_nodes", {"names": [entity_name]})
+                  if entity_name not in opened["response"] or observation not in opened["response"]:
+                      raise AssertionError(
+                          f"open_nodes did not return the synthetic entity and observation: {opened['response']}"
+                      )
+                  return opened
+              def cleanup():
+                  if memory_file.exists():
+                      memory_file.unlink()
+                  temp.cleanup()
+              return params, ["create_entities", "open_nodes"], operation, cleanup
+
+          def git_factory():
+              temp = tempfile.TemporaryDirectory(prefix="iva004-git-")
+              repo = Path(temp.name) / "repo"
+              repo.mkdir()
+              subprocess.run(["git", "init", "-q", str(repo)], check=True)
+              project = RUNTIME / "git"
+              params = StdioServerParameters(
+                  command="uv",
+                  args=[
+                      "run", "--project", str(project), "--no-sync",
+                      "mcp-server-git", "--repository", str(repo),
+                  ],
+                  env=os.environ.copy(),
+              )
+              async def operation(session):
+                  response = await call(
+                      session, "git_status", {"repo_path": str(repo)}
+                  )
+                  if not response["response"].strip():
+                      raise AssertionError("git_status returned an empty response")
+                  return response
+              return params, ["git_status"], operation, temp.cleanup
+
+          def fetch_factory():
+              project = RUNTIME / "fetch"
+              params = StdioServerParameters(
+                  command="uv",
+                  args=[
+                      "run", "--project", str(project), "--no-sync",
+                      "mcp-server-fetch",
+                  ],
+                  env=os.environ.copy(),
+              )
+              # Intentionally no tool operation: tools/list is the complete Fetch test.
+              return params, ["fetch"], None, None
+
+          async def main():
+              await record("Filesystem", filesystem_factory)
+              await record("Memory", memory_factory)
+              await record("Git", git_factory)
+              await record("Fetch", fetch_factory)
+
+              output = Path(os.environ["RUNNER_TEMP"]) / "iva004-results.json"
+              output.write_text(json.dumps(RESULTS, indent=2), encoding="utf-8")
+              lines = [
+                  "## IVA-004 MCP smoke-test results",
+                  "",
+                  "| Server | Result | Error |",
+                  "|---|---|---|",
+              ]
+              for item in RESULTS:
+                  error = (item["error"] or "—").replace("|", "/")
+                  lines.append(f"| {item['server']} | {item['status']} | {error} |")
+              lines.extend(["", "### Response snapshots", ""])
+              for item in RESULTS:
+                  lines.append(f"#### {item['server']}")
+                  lines.append("JSON snapshot:")
+                  lines.append(json.dumps(item["snapshot"], indent=2))
+                  lines.append("")
+              Path(os.environ["GITHUB_STEP_SUMMARY"]).write_text(
+                  chr(10).join(lines), encoding="utf-8"
+              )
+              print(json.dumps(RESULTS, indent=2))
+              if len(RESULTS) != 4 or any(item["status"] != "PASS" for item in RESULTS):
+                  raise SystemExit(1)
+
+          asyncio.run(main())
+          PY
+
+      - name: Run bounded stdio MCP smoke tests
+        id: smoke
+        continue-on-error: true
+        shell: bash
+        env:
+          GIT_CONFIG_NOSYSTEM: "1"
+          GIT_TERMINAL_PROMPT: "0"
+        run: |
+          uv run --project mcps/reference-servers/runtime/src/git --no-sync \
+            python "$RUNNER_TEMP/iva004_mcp_smoke.py"
+
+      - name: Upload structured test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: iva-004-mcp-smoke-results
+          path: ${{ runner.temp }}/iva004-results.json
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Enforce smoke-test outcome
+        if: always()
+        shell: bash
+        env:
+          SMOKE_OUTCOME: ${{ steps.smoke.outcome }}
+        run: |
+          if [ "$SMOKE_OUTCOME" != "success" ]; then
+            echo "IVA-004 smoke tests did not all pass (step outcome: $SMOKE_OUTCOME)." >&2
+            exit 1
+          fi
