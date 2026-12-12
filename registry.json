@@ -246,6 +246,630 @@
       },
       "license": "CC-BY-4.0 (documentation)",
       "orchestration_stage": "Persistent agent knowledge/context storage when explicitly enabled"
+    },
+    {
+      "name": "Filesystem runtime: index.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/index.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/index.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: server.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/server.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/server.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: lib.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/lib.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/lib.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: http.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/http.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/http.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: version.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/version.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/version.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: path-utils.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/path-utils.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/path-utils.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: roots-utils.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/roots-utils.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/roots-utils.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: file-resources.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/file-resources.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/file-resources.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: path-validation.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/path-validation.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/path-validation.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: pinned-directory.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/pinned-directory.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/pinned-directory.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: allowed-directories.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/allowed-directories.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/allowed-directories.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: read-only-directories.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/read-only-directories.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/read-only-directories.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Memory runtime: index.ts",
+      "path": "mcps/reference-servers/runtime/src/memory/index.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/memory/index.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Agent context persistence during authorized orchestration; protect memory storage and retention."
+    },
+    {
+      "name": "Memory runtime: http.ts",
+      "path": "mcps/reference-servers/runtime/src/memory/http.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/memory/http.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Agent context persistence during authorized orchestration; protect memory storage and retention."
+    },
+    {
+      "name": "Memory runtime: version.ts",
+      "path": "mcps/reference-servers/runtime/src/memory/version.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/memory/version.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Agent context persistence during authorized orchestration; protect memory storage and retention."
+    },
+    {
+      "name": "Git runtime: server.py",
+      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/server.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/src/mcp_server_git/server.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
+    },
+    {
+      "name": "Git runtime: __init__.py",
+      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/__init__.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/src/mcp_server_git/__init__.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
+    },
+    {
+      "name": "Git runtime: __main__.py",
+      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/__main__.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/src/mcp_server_git/__main__.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
+    },
+    {
+      "name": "Git runtime: transport.py",
+      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/transport.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/src/mcp_server_git/transport.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
+    },
+    {
+      "name": "Git runtime: pyproject.toml",
+      "path": "mcps/reference-servers/runtime/src/git/pyproject.toml",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/pyproject.toml",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Git server dependency installation and package execution."
+    },
+    {
+      "name": "Git runtime: uv.lock",
+      "path": "mcps/reference-servers/runtime/src/git/uv.lock",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/uv.lock",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Reproducible Git server dependency resolution."
+    },
+    {
+      "name": "Git runtime: README.md",
+      "path": "mcps/reference-servers/runtime/src/git/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "CC-BY-4.0 (documentation)",
+      "orchestration_stage": "Git server setup and operational reference."
+    },
+    {
+      "name": "Git runtime: LICENSE",
+      "path": "mcps/reference-servers/runtime/src/git/LICENSE",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Upstream transition notice; original MIT contributions remain under MIT",
+      "orchestration_stage": "Git runtime redistribution and attribution terms."
+    },
+    {
+      "name": "Fetch runtime: server.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/server.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/server.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: title.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/title.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/title.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: mathml.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/mathml.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/mathml.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: memory.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/memory.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/memory.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: pinning.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/pinning.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/pinning.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: timeout.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/timeout.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/timeout.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: simplify.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/simplify.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/simplify.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: __main__.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__main__.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/__main__.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: __init__.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__init__.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/__init__.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: allowlist.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/allowlist.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/allowlist.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: transport.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/transport.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/transport.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: concurrency.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/concurrency.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/concurrency.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: readability_js.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/readability_js.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/readability_js.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: pyproject.toml",
+      "path": "mcps/reference-servers/runtime/src/fetch/pyproject.toml",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/pyproject.toml",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Fetch server dependency installation and package execution."
+    },
+    {
+      "name": "Fetch runtime: uv.lock",
+      "path": "mcps/reference-servers/runtime/src/fetch/uv.lock",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/uv.lock",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Reproducible Fetch server dependency resolution."
+    },
+    {
+      "name": "Fetch runtime: README.md",
+      "path": "mcps/reference-servers/runtime/src/fetch/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "CC-BY-4.0 (documentation)",
+      "orchestration_stage": "Fetch server setup and operational reference."
+    },
+    {
+      "name": "Fetch runtime: LICENSE",
+      "path": "mcps/reference-servers/runtime/src/fetch/LICENSE",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Upstream transition notice; original MIT contributions remain under MIT",
+      "orchestration_stage": "Fetch runtime redistribution and attribution terms."
+    },
+    {
+      "name": "Filesystem build metadata: package.json",
+      "path": "mcps/reference-servers/runtime/src/filesystem/package.json",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/package.json",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Filesystem runtime build and package metadata."
+    },
+    {
+      "name": "Filesystem build metadata: tsconfig.json",
+      "path": "mcps/reference-servers/runtime/src/filesystem/tsconfig.json",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/tsconfig.json",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Filesystem runtime build and package metadata."
+    },
+    {
+      "name": "Memory build metadata: package.json",
+      "path": "mcps/reference-servers/runtime/src/memory/package.json",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/memory/package.json",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Memory runtime build and package metadata."
+    },
+    {
+      "name": "Memory build metadata: tsconfig.json",
+      "path": "mcps/reference-servers/runtime/src/memory/tsconfig.json",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/memory/tsconfig.json",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Memory runtime build and package metadata."
+    },
+    {
+      "name": "Shared TypeScript compiler configuration",
+      "path": "mcps/reference-servers/runtime/tsconfig.json",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "tsconfig.json",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Shared TypeScript compilation for Filesystem and Memory runtime packages."
+    },
+    {
+      "name": "Filesystem runtime license",
+      "path": "mcps/reference-servers/runtime/src/filesystem/LICENSE",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT",
+      "orchestration_stage": "Filesystem runtime redistribution and attribution terms."
+    },
+    {
+      "name": "Memory runtime license",
+      "path": "mcps/reference-servers/runtime/src/memory/LICENSE",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT",
+      "orchestration_stage": "Memory runtime redistribution and attribution terms."
+    },
+    {
+      "name": "Local MCP runtime build and launch guide",
+      "path": "mcps/reference-servers/runtime/BUILD_AND_LAUNCH.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "Authored in Vibe_vendor; documents upstream pinned runtime",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Project-authored documentation",
+      "orchestration_stage": "Downstream build, integration and operational handoff."
     }
   ],
   "import_batch": {
