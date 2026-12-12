@@ -16,3 +16,15 @@ Always set `--repository`. Without it, the server can access any Git repository 
 ```
 
 This invokes the official published package; the vendored folder contains upstream documentation and launch configuration, not a local copy of runtime source.
+
+
+## Local vendored runtime
+
+The production source is also included at `mcps/reference-servers/runtime/src/git`. With Python 3.10+ and uv, run:
+
+```bash
+uv sync --locked --no-dev
+uv run mcp-server-git --repository /absolute/path/to/approved/repository
+```
+
+Always set `--repository` to confine operations to the authorized repository.
