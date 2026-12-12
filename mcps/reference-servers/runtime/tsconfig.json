@@ -1,0 +1,15 @@
+// Source repository: https://github.com/modelcontextprotocol/servers | Source file: tsconfig.json | Pinned commit: 172e0d52ae4add9ce7bbade3bfa842fce34157ce (2026-12-11) | License: Apache-2.0 (new code; earlier unrelicensed contributions remain MIT per upstream LICENSE)
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}
