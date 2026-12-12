@@ -70,6 +70,7 @@ jobs:
           import os
           import subprocess
           import tempfile
+import traceback
           from pathlib import Path
 
           from mcp import ClientSession, StdioServerParameters
@@ -121,7 +122,7 @@ jobs:
                   RESULTS.append({
                       "server": name,
                       "status": "FAIL",
-                      "error": f"{type(exc).__name__}: {exc}",
+                      "error": "".join(traceback.format_exception(exc)),
                       "snapshot": None,
                   })
               finally:
