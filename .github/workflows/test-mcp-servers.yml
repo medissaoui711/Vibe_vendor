@@ -117,6 +117,15 @@ jobs:
                   self.capture.flush()
                   return item
 
+              def __aiter__(self):
+                  return self._iterate()
+
+              async def _iterate(self):
+                  async for item in self.stream:
+                      self.capture.write(repr(getattr(item, "data", item)) + chr(10))
+                      self.capture.flush()
+                      yield item
+
           async def execute_server(params, expected_tools, operation, stdout_capture, stderr_capture):
               async with stdio_client(params, errlog=stderr_capture) as (read_stream, write_stream):
                   traced_stdout = TeeReadStream(read_stream, stdout_capture)
