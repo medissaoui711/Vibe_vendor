@@ -1,0 +1,16 @@
+// Source repository: https://github.com/modelcontextprotocol/servers | Source file: src/memory/tsconfig.json | Pinned commit: 172e0d52ae4add9ce7bbade3bfa842fce34157ce (2026-12-11) | License: Apache-2.0 (new code; earlier unrelicensed contributions remain MIT per upstream LICENSE)
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "."
+  },
+  "include": [
+    "./**/*.ts"
+  ],
+  "exclude": [
+    "**/__tests__/**",
+    "**/*.test.ts",
+    "vitest.config.ts"
+  ]
+}
