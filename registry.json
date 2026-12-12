@@ -10,112 +10,101 @@
     "loops",
     "templates",
     "sandboxes",
-    "plugins"
+    "plugins",
+    "licenses",
+    "meta"
   ],
   "items": [
     {
-      "name": "Spec-Driven Development",
-      "path": "skills/agent-skills/spec-driven-development/SKILL.md",
-      "section": "skills",
+      "name": "Code Reviewer",
+      "path": "agents/addyosmani-agent-skills/agents/code-reviewer.md",
+      "section": "agents",
       "source_repository": "https://github.com/addyosmani/agent-skills",
-      "source_file": "skills/spec-driven-development/SKILL.md",
+      "source_file": "agents/code-reviewer.md",
       "version": {
-        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
-        "date": "2026-12-03"
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
       },
       "license": "MIT",
-      "orchestration_stage": "Phase 00–03: discovery, specification, planning and task decomposition"
+      "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
     },
     {
-      "name": "Test-Driven Development",
-      "path": "skills/agent-skills/test-driven-development/SKILL.md",
-      "section": "skills",
+      "name": "Security Auditor",
+      "path": "agents/addyosmani-agent-skills/agents/security-auditor.md",
+      "section": "agents",
       "source_repository": "https://github.com/addyosmani/agent-skills",
-      "source_file": "skills/test-driven-development/SKILL.md",
+      "source_file": "agents/security-auditor.md",
       "version": {
-        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
-        "date": "2026-12-03"
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
       },
       "license": "MIT",
-      "orchestration_stage": "Implementation and verification phases"
+      "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
     },
     {
-      "name": "Code Review and Quality",
-      "path": "skills/agent-skills/code-review-and-quality/SKILL.md",
-      "section": "skills",
-      "source_repository": "https://github.com/addyosmani/agent-skills",
-      "source_file": "skills/code-review-and-quality/SKILL.md",
+      "name": "Ux Design Expert",
+      "path": "agents/centminmod-claude-setup/ux-design-expert.md",
+      "section": "agents",
+      "source_repository": "https://github.com/centminmod/my-claude-code-setup",
+      "source_file": ".claude/agents/ux-design-expert.md",
       "version": {
-        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
-        "date": "2026-12-03"
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
       },
       "license": "MIT",
-      "orchestration_stage": "Quality gates, pre-merge review and release readiness"
+      "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
     },
     {
-      "name": "Accessibility Engineering",
-      "path": "skills/agent-skills/accessibility-engineering/SKILL.md",
-      "section": "skills",
-      "source_repository": "https://github.com/addyosmani/agent-skills",
-      "source_file": "skills/accessibility-engineering/SKILL.md",
+      "name": "Agents Concepts",
+      "path": "agents/crewai/agents-concepts.mdx",
+      "section": "agents",
+      "source_repository": "https://github.com/crewAIInc/crewAI",
+      "source_file": "docs/edge/en/concepts/agents-concepts.mdx",
       "version": {
-        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
-        "date": "2026-12-03"
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT-style license; original retained",
+      "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Build Checker",
+      "path": "agents/davila7-claude-code-templates/build-checker.md",
+      "section": "agents",
+      "source_repository": "https://github.com/davila7/claude-code-templates",
+      "source_file": ".claude/agents/build-checker.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
       },
       "license": "MIT",
-      "orchestration_stage": "UX/UI verification and pre-release accessibility audit"
+      "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
     },
     {
-      "name": "Context7 Plugin Documentation",
-      "path": "mcps/context7/README.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/upstash/context7",
-      "source_file": "plugins/agent-plugins/context7/README.md",
+      "name": "Pr Reviewer",
+      "path": "agents/feiskyer-claude-code-settings/pr-reviewer.md",
+      "section": "agents",
+      "source_repository": "https://github.com/feiskyer/claude-code-settings",
+      "source_file": "agents/pr-reviewer.md",
       "version": {
-        "commit": "bd79dd99ee929d0dacd0265d69255c8955529b11",
-        "date": "2026-12-11"
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
       },
       "license": "MIT",
-      "orchestration_stage": "Documentation lookup during discovery, implementation and verification"
+      "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
     },
     {
-      "name": "Context7 MCP Configuration",
-      "path": "mcps/context7/MCP_CONFIGURATION.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/upstash/context7",
-      "source_file": "plugins/agent-plugins/context7/mcp.json",
+      "name": "README",
+      "path": "agents/README.md",
+      "section": "agents",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "agents/README.md",
       "version": {
-        "commit": "bd79dd99ee929d0dacd0265d69255c8955529b11",
-        "date": "2026-12-11"
+        "commit": "working-tree",
+        "date": "2026-12-13"
       },
-      "license": "MIT",
-      "orchestration_stage": "Current library/API documentation lookup across discovery, implementation and verification"
-    },
-    {
-      "name": "Graphify Documentation",
-      "path": "mcps/graphify/README.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/Graphify-Labs/graphify",
-      "source_file": "README.md",
-      "version": {
-        "commit": "464e551a0dea57f821965c5b2085ab0aa99dfc53",
-        "date": "2026-12-12"
-      },
-      "license": "Apache-2.0 (repository; legacy portions may remain MIT)",
-      "orchestration_stage": "Repository discovery, architecture comprehension and codebase context during implementation"
-    },
-    {
-      "name": "Graphify Configuration Reference",
-      "path": "mcps/graphify/CONFIGURATION.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/Graphify-Labs/graphify",
-      "source_file": "README.md",
-      "version": {
-        "commit": "464e551a0dea57f821965c5b2085ab0aa99dfc53",
-        "date": "2026-12-12"
-      },
-      "license": "Apache-2.0 (repository; legacy portions may remain MIT)",
-      "orchestration_stage": "Repository discovery and architecture/codebase context during implementation"
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
     },
     {
       "name": "Strix Agent Documentation",
@@ -144,69 +133,797 @@
       "orchestration_stage": "Security assessment orchestration and delegated validation; authorization/scope gates apply"
     },
     {
-      "name": "MCP Filesystem Server Documentation",
-      "path": "mcps/reference-servers/filesystem/README.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/README.md",
+      "name": "Agent Organizer",
+      "path": "agents/voltagent-subagents/agent-organizer.md",
+      "section": "agents",
+      "source_repository": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "source_file": "categories/09-meta-orchestration/agent-organizer.md",
       "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
       },
-      "license": "CC-BY-4.0 (documentation)",
-      "orchestration_stage": "Local workspace/file access during implementation"
+      "license": "MIT",
+      "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
     },
     {
-      "name": "MCP Filesystem Configuration",
-      "path": "mcps/reference-servers/filesystem/MCP_CONFIGURATION.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/README.md",
+      "name": "Multi Agent Coordinator",
+      "path": "agents/voltagent-subagents/multi-agent-coordinator.md",
+      "section": "agents",
+      "source_repository": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "source_file": "categories/09-meta-orchestration/multi-agent-coordinator.md",
       "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
       },
-      "license": "CC-BY-4.0 (documentation)",
-      "orchestration_stage": "Implementation workspace file access with explicit allowed-directory boundaries"
+      "license": "MIT",
+      "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
     },
     {
-      "name": "MCP Git Server Documentation",
-      "path": "mcps/reference-servers/git/README.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/git/README.md",
+      "name": "Backend Architect",
+      "path": "agents/wshobson-agents/backend-architect.md",
+      "section": "agents",
+      "source_repository": "https://github.com/wshobson/agents",
+      "source_file": "plugins/backend-development/agents/backend-architect.md",
       "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
       },
-      "license": "CC-BY-4.0 (documentation)",
-      "orchestration_stage": "Repository inspection and controlled Git operations"
+      "license": "MIT",
+      "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
     },
     {
-      "name": "MCP Git Configuration",
-      "path": "mcps/reference-servers/git/MCP_CONFIGURATION.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/git/README.md",
+      "name": "Security Auditor",
+      "path": "agents/wshobson-agents/security-auditor.md",
+      "section": "agents",
+      "source_repository": "https://github.com/wshobson/agents",
+      "source_file": "plugins/backend-development/agents/security-auditor.md",
       "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
       },
-      "license": "CC-BY-4.0 (documentation)",
-      "orchestration_stage": "Repository inspection and controlled Git operations; enforce --repository confinement"
+      "license": "MIT",
+      "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
     },
     {
-      "name": "MCP Fetch Server Documentation",
-      "path": "mcps/reference-servers/fetch/README.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/fetch/README.md",
+      "name": "Test Automator",
+      "path": "agents/wshobson-agents/test-automator.md",
+      "section": "agents",
+      "source_repository": "https://github.com/wshobson/agents",
+      "source_file": "plugins/backend-development/agents/test-automator.md",
       "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Review",
+      "path": "commands/addyosmani-agent-skills/commands/review.toml",
+      "section": "commands",
+      "source_repository": "https://github.com/addyosmani/agent-skills",
+      "source_file": "commands/review.toml",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated commands reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Test",
+      "path": "commands/addyosmani-agent-skills/commands/test.toml",
+      "section": "commands",
+      "source_repository": "https://github.com/addyosmani/agent-skills",
+      "source_file": "commands/test.toml",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated commands reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Security Audit",
+      "path": "commands/centminmod-claude-setup/security-audit.md",
+      "section": "commands",
+      "source_repository": "https://github.com/centminmod/my-claude-code-setup",
+      "source_file": ".claude/commands/security/security-audit.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated commands reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Lint",
+      "path": "commands/davila7-claude-code-templates/lint.md",
+      "section": "commands",
+      "source_repository": "https://github.com/davila7/claude-code-templates",
+      "source_file": ".claude/commands/lint.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated commands reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "commands/README.md",
+      "section": "commands",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "commands/README.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "Block Dangerous Commands",
+      "path": "hooks/karanb192-claude-code-hooks/block-dangerous-commands/block-dangerous-commands.js",
+      "section": "hooks",
+      "source_repository": "https://github.com/karanb192/claude-code-hooks",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated hooks reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Hooks",
+      "path": "hooks/karanb192-claude-code-hooks/block-dangerous-commands/hooks.json",
+      "section": "hooks",
+      "source_repository": "https://github.com/karanb192/claude-code-hooks",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated hooks reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Plugin",
+      "path": "hooks/karanb192-claude-code-hooks/block-dangerous-commands/plugin.json",
+      "section": "hooks",
+      "source_repository": "https://github.com/karanb192/claude-code-hooks",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated hooks reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "hooks/karanb192-claude-code-hooks/block-dangerous-commands/README.md",
+      "section": "hooks",
+      "source_repository": "https://github.com/karanb192/claude-code-hooks",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated hooks reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "hooks/README.md",
+      "section": "hooks",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "hooks/README.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "Hooks Config",
+      "path": "hooks/shanraisshan-claude-code-hooks/hooks-config.json",
+      "section": "hooks",
+      "source_repository": "https://github.com/shanraisshan/claude-code-hooks",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated hooks reference asset; see source attribution ledger"
+    },
+    {
+      "name": "HOOKS README",
+      "path": "hooks/shanraisshan-claude-code-hooks/HOOKS-README.md",
+      "section": "hooks",
+      "source_repository": "https://github.com/shanraisshan/claude-code-hooks",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated hooks reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Hooks",
+      "path": "hooks/shanraisshan-claude-code-hooks/hooks.py",
+      "section": "hooks",
+      "source_repository": "https://github.com/shanraisshan/claude-code-hooks",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated hooks reference asset; see source attribution ledger"
+    },
+    {
+      "name": "IMPORT INTEGRITY AUDIT",
+      "path": "IMPORT_INTEGRITY_AUDIT.md",
+      "section": "meta",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "IMPORT_INTEGRITY_AUDIT.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/addyosmani-agent-skills/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/addyosmani/agent-skills",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/anthropic-claude-plugins-official/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/anthropics/claude-plugins-official",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/anthropic-official-discord/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/anthropics/claude-plugins-official",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/ccplugins-awesome-claude-code-plugins/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/ccplugins/awesome-claude-code-plugins",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/centminmod-claude-setup/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/centminmod/my-claude-code-setup",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/context7/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/upstash/context7",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/create-t3-app/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/t3-oss/create-t3-app",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/crewai/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/crewAIInc/crewAI",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT-style license; original retained",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/davila7-claude-code-templates/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/davila7/claude-code-templates",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/e2b/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/e2b-dev/E2B",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/feiskyer-claude-code-settings/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/feiskyer/claude-code-settings",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/firecracker/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/firecracker-microvm/firecracker",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/firecrawl-mcp-server/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/github-mcp-server/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/github/github-mcp-server",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/google-adk-python/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/google/adk-python",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/gptaku-core/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/fivetaku/gptaku_plugins",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/gptaku-plugins/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/fivetaku/gptaku_plugins",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/graphify/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/gvisor/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/google/gvisor",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/karanb192-claude-code-hooks/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/karanb192/claude-code-hooks",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/mattpocock-skills/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/mattpocock/skills",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/modelcontextprotocol-servers/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT → Apache-2.0 transition notice in source LICENSE",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/nextjs-boilerplate/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/ixartz/Next-js-Boilerplate",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/obra-superpowers/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/obra/superpowers",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/playwright-mcp/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/microsoft/playwright-mcp",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/shanraisshan-claude-code-hooks/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/shanraisshan/claude-code-hooks",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/strix/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/usestrix/strix",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/voltagent-subagents/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "LICENSE",
+      "path": "licenses/wshobson-agents/LICENSE",
+      "section": "licenses",
+      "source_repository": "https://github.com/wshobson/agents",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated licenses reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Human In The Loop",
+      "path": "loops/crewai/human-in-the-loop.mdx",
+      "section": "loops",
+      "source_repository": "https://github.com/crewAIInc/crewAI",
+      "source_file": "docs/edge/en/learn/human-in-the-loop.mdx",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT-style license; original retained",
+      "orchestration_stage": "Curated loops reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Human In The Loop",
+      "path": "loops/google-adk/human-in-the-loop.md",
+      "section": "loops",
+      "source_repository": "https://github.com/google/adk-python",
+      "source_file": ".agents/skills/adk-agent-builder/references/human-in-the-loop.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated loops reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Multi Agent",
+      "path": "loops/google-adk/multi-agent.md",
+      "section": "loops",
+      "source_repository": "https://github.com/google/adk-python",
+      "source_file": ".agents/skills/adk-agent-builder/references/multi-agent.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated loops reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Parallel And Fanout",
+      "path": "loops/google-adk/parallel-and-fanout.md",
+      "section": "loops",
+      "source_repository": "https://github.com/google/adk-python",
+      "source_file": ".agents/skills/adk-agent-builder/references/parallel-and-fanout.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated loops reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "loops/README.md",
+      "section": "loops",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "loops/README.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "Context7 MCP Configuration",
+      "path": "mcps/context7/MCP_CONFIGURATION.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/upstash/context7",
+      "source_file": "plugins/agent-plugins/context7/mcp.json",
+      "version": {
+        "commit": "bd79dd99ee929d0dacd0265d69255c8955529b11",
         "date": "2026-12-11"
       },
       "license": "MIT",
-      "orchestration_stage": "External documentation and research retrieval"
+      "orchestration_stage": "Current library/API documentation lookup across discovery, implementation and verification"
+    },
+    {
+      "name": "Context7 Plugin Documentation",
+      "path": "mcps/context7/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/upstash/context7",
+      "source_file": "plugins/agent-plugins/context7/README.md",
+      "version": {
+        "commit": "bd79dd99ee929d0dacd0265d69255c8955529b11",
+        "date": "2026-12-11"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Documentation lookup during discovery, implementation and verification"
+    },
+    {
+      "name": "SKILL",
+      "path": "mcps/context7/SKILL.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/upstash/context7",
+      "source_file": "packages/opencode/skills/context7-mcp/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated mcps reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Skills",
+      "path": "mcps/firecrawl-mcp-server/skills.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "source_file": "src/skills.ts",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated mcps reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Graphify Configuration Reference",
+      "path": "mcps/graphify/CONFIGURATION.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "README.md",
+      "version": {
+        "commit": "464e551a0dea57f821965c5b2085ab0aa99dfc53",
+        "date": "2026-12-12"
+      },
+      "license": "Apache-2.0 (repository; legacy portions may remain MIT)",
+      "orchestration_stage": "Repository discovery and architecture/codebase context during implementation"
+    },
+    {
+      "name": "Graphify Documentation",
+      "path": "mcps/graphify/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "README.md",
+      "version": {
+        "commit": "464e551a0dea57f821965c5b2085ab0aa99dfc53",
+        "date": "2026-12-12"
+      },
+      "license": "Apache-2.0 (repository; legacy portions may remain MIT)",
+      "orchestration_stage": "Repository discovery, architecture comprehension and codebase context during implementation"
+    },
+    {
+      "name": "README",
+      "path": "mcps/playwright-mcp/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/microsoft/playwright-mcp",
+      "source_file": "README.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated mcps reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "mcps/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "mcps/README.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
     },
     {
       "name": "MCP Fetch Configuration",
@@ -222,17 +939,69 @@
       "orchestration_stage": "External documentation and research retrieval; keep SSRF/private-address protections enabled"
     },
     {
-      "name": "MCP Memory Server Documentation",
-      "path": "mcps/reference-servers/memory/README.md",
+      "name": "MCP Fetch Server Documentation",
+      "path": "mcps/reference-servers/fetch/README.md",
       "section": "mcps",
       "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/memory/README.md",
+      "source_file": "src/fetch/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT",
+      "orchestration_stage": "External documentation and research retrieval"
+    },
+    {
+      "name": "MCP Filesystem Configuration",
+      "path": "mcps/reference-servers/filesystem/MCP_CONFIGURATION.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/README.md",
       "version": {
         "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
         "date": "2026-12-11"
       },
       "license": "CC-BY-4.0 (documentation)",
-      "orchestration_stage": "Persistent agent knowledge/context storage when explicitly enabled"
+      "orchestration_stage": "Implementation workspace file access with explicit allowed-directory boundaries"
+    },
+    {
+      "name": "MCP Filesystem Server Documentation",
+      "path": "mcps/reference-servers/filesystem/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "CC-BY-4.0 (documentation)",
+      "orchestration_stage": "Local workspace/file access during implementation"
+    },
+    {
+      "name": "MCP Git Configuration",
+      "path": "mcps/reference-servers/git/MCP_CONFIGURATION.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "CC-BY-4.0 (documentation)",
+      "orchestration_stage": "Repository inspection and controlled Git operations; enforce --repository confinement"
+    },
+    {
+      "name": "MCP Git Server Documentation",
+      "path": "mcps/reference-servers/git/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "CC-BY-4.0 (documentation)",
+      "orchestration_stage": "Repository inspection and controlled Git operations"
     },
     {
       "name": "MCP Memory Configuration",
@@ -248,294 +1017,34 @@
       "orchestration_stage": "Persistent agent knowledge/context storage when explicitly enabled"
     },
     {
-      "name": "Filesystem runtime: index.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/index.ts",
+      "name": "MCP Memory Server Documentation",
+      "path": "mcps/reference-servers/memory/README.md",
       "section": "mcps",
       "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/index.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Filesystem runtime: server.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/server.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/server.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Filesystem runtime: lib.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/lib.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/lib.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Filesystem runtime: http.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/http.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/http.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Filesystem runtime: version.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/version.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/version.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Filesystem runtime: path-utils.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/path-utils.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/path-utils.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Filesystem runtime: roots-utils.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/roots-utils.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/roots-utils.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Filesystem runtime: file-resources.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/file-resources.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/file-resources.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Filesystem runtime: path-validation.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/path-validation.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/path-validation.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Filesystem runtime: pinned-directory.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/pinned-directory.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/pinned-directory.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Filesystem runtime: allowed-directories.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/allowed-directories.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/allowed-directories.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Filesystem runtime: read-only-directories.ts",
-      "path": "mcps/reference-servers/runtime/src/filesystem/read-only-directories.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/filesystem/read-only-directories.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
-    },
-    {
-      "name": "Memory runtime: index.ts",
-      "path": "mcps/reference-servers/runtime/src/memory/index.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/memory/index.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Agent context persistence during authorized orchestration; protect memory storage and retention."
-    },
-    {
-      "name": "Memory runtime: http.ts",
-      "path": "mcps/reference-servers/runtime/src/memory/http.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/memory/http.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Agent context persistence during authorized orchestration; protect memory storage and retention."
-    },
-    {
-      "name": "Memory runtime: version.ts",
-      "path": "mcps/reference-servers/runtime/src/memory/version.ts",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/memory/version.ts",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
-      "orchestration_stage": "Agent context persistence during authorized orchestration; protect memory storage and retention."
-    },
-    {
-      "name": "Git runtime: server.py",
-      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/server.py",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/git/src/mcp_server_git/server.py",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "MIT (declared by upstream package metadata)",
-      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
-    },
-    {
-      "name": "Git runtime: __init__.py",
-      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/__init__.py",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/git/src/mcp_server_git/__init__.py",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "MIT (declared by upstream package metadata)",
-      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
-    },
-    {
-      "name": "Git runtime: __main__.py",
-      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/__main__.py",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/git/src/mcp_server_git/__main__.py",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "MIT (declared by upstream package metadata)",
-      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
-    },
-    {
-      "name": "Git runtime: transport.py",
-      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/transport.py",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/git/src/mcp_server_git/transport.py",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "MIT (declared by upstream package metadata)",
-      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
-    },
-    {
-      "name": "Git runtime: pyproject.toml",
-      "path": "mcps/reference-servers/runtime/src/git/pyproject.toml",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/git/pyproject.toml",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "MIT (declared by upstream package metadata)",
-      "orchestration_stage": "Git server dependency installation and package execution."
-    },
-    {
-      "name": "Git runtime: uv.lock",
-      "path": "mcps/reference-servers/runtime/src/git/uv.lock",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/git/uv.lock",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "MIT (declared by upstream package metadata)",
-      "orchestration_stage": "Reproducible Git server dependency resolution."
-    },
-    {
-      "name": "Git runtime: README.md",
-      "path": "mcps/reference-servers/runtime/src/git/README.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/git/README.md",
+      "source_file": "src/memory/README.md",
       "version": {
         "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
         "date": "2026-12-11"
       },
       "license": "CC-BY-4.0 (documentation)",
-      "orchestration_stage": "Git server setup and operational reference."
+      "orchestration_stage": "Persistent agent knowledge/context storage when explicitly enabled"
     },
     {
-      "name": "Git runtime: LICENSE",
-      "path": "mcps/reference-servers/runtime/src/git/LICENSE",
+      "name": "Local MCP runtime build and launch guide",
+      "path": "mcps/reference-servers/runtime/BUILD_AND_LAUNCH.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "Authored in Vibe_vendor; documents upstream pinned runtime",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Project-authored documentation",
+      "orchestration_stage": "Downstream build, integration and operational handoff."
+    },
+    {
+      "name": "Fetch runtime: LICENSE",
+      "path": "mcps/reference-servers/runtime/src/fetch/LICENSE",
       "section": "mcps",
       "source_repository": "https://github.com/modelcontextprotocol/servers",
       "source_file": "LICENSE",
@@ -544,14 +1053,40 @@
         "date": "2026-12-11"
       },
       "license": "Upstream transition notice; original MIT contributions remain under MIT",
-      "orchestration_stage": "Git runtime redistribution and attribution terms."
+      "orchestration_stage": "Fetch runtime redistribution and attribution terms."
     },
     {
-      "name": "Fetch runtime: server.py",
-      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/server.py",
+      "name": "Fetch runtime: pyproject.toml",
+      "path": "mcps/reference-servers/runtime/src/fetch/pyproject.toml",
       "section": "mcps",
       "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/fetch/src/mcp_server_fetch/server.py",
+      "source_file": "src/fetch/pyproject.toml",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Fetch server dependency installation and package execution."
+    },
+    {
+      "name": "Fetch runtime: README.md",
+      "path": "mcps/reference-servers/runtime/src/fetch/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "CC-BY-4.0 (documentation)",
+      "orchestration_stage": "Fetch server setup and operational reference."
+    },
+    {
+      "name": "Fetch runtime: __init__.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__init__.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/__init__.py",
       "version": {
         "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
         "date": "2026-12-11"
@@ -560,11 +1095,37 @@
       "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
     },
     {
-      "name": "Fetch runtime: title.py",
-      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/title.py",
+      "name": "Fetch runtime: __main__.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__main__.py",
       "section": "mcps",
       "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/fetch/src/mcp_server_fetch/title.py",
+      "source_file": "src/fetch/src/mcp_server_fetch/__main__.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: allowlist.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/allowlist.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/allowlist.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: concurrency.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/concurrency.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/concurrency.py",
       "version": {
         "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
         "date": "2026-12-11"
@@ -612,11 +1173,24 @@
       "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
     },
     {
-      "name": "Fetch runtime: timeout.py",
-      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/timeout.py",
+      "name": "Fetch runtime: readability_js.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/readability_js.py",
       "section": "mcps",
       "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/fetch/src/mcp_server_fetch/timeout.py",
+      "source_file": "src/fetch/src/mcp_server_fetch/readability_js.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
+    },
+    {
+      "name": "Fetch runtime: server.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/server.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/fetch/src/mcp_server_fetch/server.py",
       "version": {
         "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
         "date": "2026-12-11"
@@ -638,11 +1212,11 @@
       "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
     },
     {
-      "name": "Fetch runtime: __main__.py",
-      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__main__.py",
+      "name": "Fetch runtime: timeout.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/timeout.py",
       "section": "mcps",
       "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/fetch/src/mcp_server_fetch/__main__.py",
+      "source_file": "src/fetch/src/mcp_server_fetch/timeout.py",
       "version": {
         "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
         "date": "2026-12-11"
@@ -651,24 +1225,11 @@
       "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
     },
     {
-      "name": "Fetch runtime: __init__.py",
-      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__init__.py",
+      "name": "Fetch runtime: title.py",
+      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/title.py",
       "section": "mcps",
       "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/fetch/src/mcp_server_fetch/__init__.py",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "MIT (declared by upstream package metadata)",
-      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
-    },
-    {
-      "name": "Fetch runtime: allowlist.py",
-      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/allowlist.py",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/fetch/src/mcp_server_fetch/allowlist.py",
+      "source_file": "src/fetch/src/mcp_server_fetch/title.py",
       "version": {
         "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
         "date": "2026-12-11"
@@ -690,45 +1251,6 @@
       "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
     },
     {
-      "name": "Fetch runtime: concurrency.py",
-      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/concurrency.py",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/fetch/src/mcp_server_fetch/concurrency.py",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "MIT (declared by upstream package metadata)",
-      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
-    },
-    {
-      "name": "Fetch runtime: readability_js.py",
-      "path": "mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/readability_js.py",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/fetch/src/mcp_server_fetch/readability_js.py",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "MIT (declared by upstream package metadata)",
-      "orchestration_stage": "External research and documentation retrieval; retain SSRF, private-address, host allowlist and resource-limit protections."
-    },
-    {
-      "name": "Fetch runtime: pyproject.toml",
-      "path": "mcps/reference-servers/runtime/src/fetch/pyproject.toml",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/fetch/pyproject.toml",
-      "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
-      },
-      "license": "MIT (declared by upstream package metadata)",
-      "orchestration_stage": "Fetch server dependency installation and package execution."
-    },
-    {
       "name": "Fetch runtime: uv.lock",
       "path": "mcps/reference-servers/runtime/src/fetch/uv.lock",
       "section": "mcps",
@@ -742,21 +1264,73 @@
       "orchestration_stage": "Reproducible Fetch server dependency resolution."
     },
     {
-      "name": "Fetch runtime: README.md",
-      "path": "mcps/reference-servers/runtime/src/fetch/README.md",
+      "name": "Filesystem runtime: allowed-directories.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/allowed-directories.ts",
       "section": "mcps",
       "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "src/fetch/README.md",
+      "source_file": "src/filesystem/allowed-directories.ts",
       "version": {
         "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
         "date": "2026-12-11"
       },
-      "license": "CC-BY-4.0 (documentation)",
-      "orchestration_stage": "Fetch server setup and operational reference."
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
     },
     {
-      "name": "Fetch runtime: LICENSE",
-      "path": "mcps/reference-servers/runtime/src/fetch/LICENSE",
+      "name": "Filesystem runtime: file-resources.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/file-resources.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/file-resources.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: http.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/http.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/http.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: index.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/index.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/index.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: lib.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/lib.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/lib.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime license",
+      "path": "mcps/reference-servers/runtime/src/filesystem/LICENSE",
       "section": "mcps",
       "source_repository": "https://github.com/modelcontextprotocol/servers",
       "source_file": "LICENSE",
@@ -764,8 +1338,8 @@
         "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
         "date": "2026-12-11"
       },
-      "license": "Upstream transition notice; original MIT contributions remain under MIT",
-      "orchestration_stage": "Fetch runtime redistribution and attribution terms."
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT",
+      "orchestration_stage": "Filesystem runtime redistribution and attribution terms."
     },
     {
       "name": "Filesystem build metadata: package.json",
@@ -781,6 +1355,84 @@
       "orchestration_stage": "Filesystem runtime build and package metadata."
     },
     {
+      "name": "Filesystem runtime: path-utils.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/path-utils.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/path-utils.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: path-validation.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/path-validation.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/path-validation.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: pinned-directory.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/pinned-directory.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/pinned-directory.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: read-only-directories.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/read-only-directories.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/read-only-directories.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: roots-utils.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/roots-utils.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/roots-utils.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Filesystem runtime: server.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/server.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/server.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
       "name": "Filesystem build metadata: tsconfig.json",
       "path": "mcps/reference-servers/runtime/src/filesystem/tsconfig.json",
       "section": "mcps",
@@ -792,6 +1444,162 @@
       },
       "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
       "orchestration_stage": "Filesystem runtime build and package metadata."
+    },
+    {
+      "name": "Filesystem runtime: version.ts",
+      "path": "mcps/reference-servers/runtime/src/filesystem/version.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/filesystem/version.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Implementation runtime: bounded workspace file access; enforce allowed-directory and read-only policies."
+    },
+    {
+      "name": "Git runtime: LICENSE",
+      "path": "mcps/reference-servers/runtime/src/git/LICENSE",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Upstream transition notice; original MIT contributions remain under MIT",
+      "orchestration_stage": "Git runtime redistribution and attribution terms."
+    },
+    {
+      "name": "Git runtime: pyproject.toml",
+      "path": "mcps/reference-servers/runtime/src/git/pyproject.toml",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/pyproject.toml",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Git server dependency installation and package execution."
+    },
+    {
+      "name": "Git runtime: README.md",
+      "path": "mcps/reference-servers/runtime/src/git/README.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/README.md",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "CC-BY-4.0 (documentation)",
+      "orchestration_stage": "Git server setup and operational reference."
+    },
+    {
+      "name": "Git runtime: __init__.py",
+      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/__init__.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/src/mcp_server_git/__init__.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
+    },
+    {
+      "name": "Git runtime: __main__.py",
+      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/__main__.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/src/mcp_server_git/__main__.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
+    },
+    {
+      "name": "Git runtime: server.py",
+      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/server.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/src/mcp_server_git/server.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
+    },
+    {
+      "name": "Git runtime: transport.py",
+      "path": "mcps/reference-servers/runtime/src/git/src/mcp_server_git/transport.py",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/src/mcp_server_git/transport.py",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Repository inspection and controlled Git automation; always confine execution with --repository."
+    },
+    {
+      "name": "Git runtime: uv.lock",
+      "path": "mcps/reference-servers/runtime/src/git/uv.lock",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/git/uv.lock",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "MIT (declared by upstream package metadata)",
+      "orchestration_stage": "Reproducible Git server dependency resolution."
+    },
+    {
+      "name": "Memory runtime: http.ts",
+      "path": "mcps/reference-servers/runtime/src/memory/http.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/memory/http.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Agent context persistence during authorized orchestration; protect memory storage and retention."
+    },
+    {
+      "name": "Memory runtime: index.ts",
+      "path": "mcps/reference-servers/runtime/src/memory/index.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/memory/index.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Agent context persistence during authorized orchestration; protect memory storage and retention."
+    },
+    {
+      "name": "Memory runtime license",
+      "path": "mcps/reference-servers/runtime/src/memory/LICENSE",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "LICENSE",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT",
+      "orchestration_stage": "Memory runtime redistribution and attribution terms."
     },
     {
       "name": "Memory build metadata: package.json",
@@ -820,6 +1628,19 @@
       "orchestration_stage": "Memory runtime build and package metadata."
     },
     {
+      "name": "Memory runtime: version.ts",
+      "path": "mcps/reference-servers/runtime/src/memory/version.ts",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "src/memory/version.ts",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE",
+      "orchestration_stage": "Agent context persistence during authorized orchestration; protect memory storage and retention."
+    },
+    {
       "name": "Shared TypeScript compiler configuration",
       "path": "mcps/reference-servers/runtime/tsconfig.json",
       "section": "mcps",
@@ -833,43 +1654,732 @@
       "orchestration_stage": "Shared TypeScript compilation for Filesystem and Memory runtime packages."
     },
     {
-      "name": "Filesystem runtime license",
-      "path": "mcps/reference-servers/runtime/src/filesystem/LICENSE",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "LICENSE",
+      "name": "README",
+      "path": "mods/README.md",
+      "section": "mods",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "mods/README.md",
       "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
+        "commit": "working-tree",
+        "date": "2026-12-13"
       },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT",
-      "orchestration_stage": "Filesystem runtime redistribution and attribution terms."
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
     },
     {
-      "name": "Memory runtime license",
-      "path": "mcps/reference-servers/runtime/src/memory/LICENSE",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "LICENSE",
+      "name": "Plugin",
+      "path": "plugins/anthropic-official/discord/plugin.json",
+      "section": "plugins",
+      "source_repository": "https://github.com/anthropics/claude-plugins-official",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
       "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
       },
-      "license": "Apache-2.0 for new code; earlier unrelicensed contributions remain MIT",
-      "orchestration_stage": "Memory runtime redistribution and attribution terms."
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated plugins reference asset; see source attribution ledger"
     },
     {
-      "name": "Local MCP runtime build and launch guide",
-      "path": "mcps/reference-servers/runtime/BUILD_AND_LAUNCH.md",
-      "section": "mcps",
-      "source_repository": "https://github.com/modelcontextprotocol/servers",
-      "source_file": "Authored in Vibe_vendor; documents upstream pinned runtime",
+      "name": "README",
+      "path": "plugins/anthropic-official/discord/README.md",
+      "section": "plugins",
+      "source_repository": "https://github.com/anthropics/claude-plugins-official",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
       "version": {
-        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-        "date": "2026-12-11"
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
       },
-      "license": "Project-authored documentation",
-      "orchestration_stage": "Downstream build, integration and operational handoff."
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated plugins reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "plugins/anthropic-official/discord/skills/access/SKILL.md",
+      "section": "plugins",
+      "source_repository": "https://github.com/anthropics/claude-plugins-official",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated plugins reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "plugins/anthropic-official/discord/skills/configure/SKILL.md",
+      "section": "plugins",
+      "source_repository": "https://github.com/anthropics/claude-plugins-official",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated plugins reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Agent Preflight",
+      "path": "plugins/ccplugins/agent-safety-preflight/agent-preflight.md",
+      "section": "plugins",
+      "source_repository": "https://github.com/ccplugins/awesome-claude-code-plugins",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated plugins reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Plugin",
+      "path": "plugins/ccplugins/agent-safety-preflight/plugin.json",
+      "section": "plugins",
+      "source_repository": "https://github.com/ccplugins/awesome-claude-code-plugins",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated plugins reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Hooks",
+      "path": "plugins/gptaku/core/hooks.json",
+      "section": "plugins",
+      "source_repository": "https://github.com/fivetaku/gptaku_plugins",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated plugins reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Plugin",
+      "path": "plugins/gptaku/core/plugin.json",
+      "section": "plugins",
+      "source_repository": "https://github.com/fivetaku/gptaku_plugins",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated plugins reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "plugins/gptaku/core/README.md",
+      "section": "plugins",
+      "source_repository": "https://github.com/fivetaku/gptaku_plugins",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated plugins reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "plugins/gptaku/core/skills/setup/SKILL.md",
+      "section": "plugins",
+      "source_repository": "https://github.com/fivetaku/gptaku_plugins",
+      "source_file": "NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated plugins reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "plugins/README.md",
+      "section": "plugins",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "plugins/README.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "README",
+      "path": "README.md",
+      "section": "meta",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "README.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "Registry",
+      "path": "registry.json",
+      "section": "meta",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "registry.json",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "Cli README",
+      "path": "sandboxes/e2b/cli-README.md",
+      "section": "sandboxes",
+      "source_repository": "https://github.com/e2b-dev/E2B",
+      "source_file": "packages/cli/README.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated sandboxes reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Nitro Sandboxes",
+      "path": "sandboxes/firecracker/nitro-sandboxes.md",
+      "section": "sandboxes",
+      "source_repository": "https://github.com/firecracker-microvm/firecracker",
+      "source_file": "docs/nitro-sandboxes/README.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated sandboxes reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "sandboxes/gvisor/README.md",
+      "section": "sandboxes",
+      "source_repository": "https://github.com/google/gvisor",
+      "source_file": "examples/sandboxexec/python/README.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated sandboxes reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Safe Runner",
+      "path": "sandboxes/gvisor/safe_runner.py",
+      "section": "sandboxes",
+      "source_repository": "https://github.com/google/gvisor",
+      "source_file": "examples/sandboxexec/python/safe_runner.py",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated sandboxes reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "sandboxes/README.md",
+      "section": "sandboxes",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "sandboxes/README.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "Settings",
+      "path": "settings/centminmod-claude-setup/settings.json",
+      "section": "settings",
+      "source_repository": "https://github.com/centminmod/my-claude-code-setup",
+      "source_file": ".claude/settings.json",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated settings reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Azure Foundry Settings",
+      "path": "settings/feiskyer-claude-code-settings/azure-foundry-settings.json",
+      "section": "settings",
+      "source_repository": "https://github.com/feiskyer/claude-code-settings",
+      "source_file": "settings/azure-foundry-settings.json",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated settings reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Openrouter Settings",
+      "path": "settings/feiskyer-claude-code-settings/openrouter-settings.json",
+      "section": "settings",
+      "source_repository": "https://github.com/feiskyer/claude-code-settings",
+      "source_file": "settings/openrouter-settings.json",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated settings reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "settings/README.md",
+      "section": "settings",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "settings/README.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "Accessibility Engineering",
+      "path": "skills/agent-skills/accessibility-engineering/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/addyosmani/agent-skills",
+      "source_file": "skills/accessibility-engineering/SKILL.md",
+      "version": {
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "date": "2026-12-03"
+      },
+      "license": "MIT",
+      "orchestration_stage": "UX/UI verification and pre-release accessibility audit"
+    },
+    {
+      "name": "Code Review and Quality",
+      "path": "skills/agent-skills/code-review-and-quality/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/addyosmani/agent-skills",
+      "source_file": "skills/code-review-and-quality/SKILL.md",
+      "version": {
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "date": "2026-12-03"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Quality gates, pre-merge review and release readiness"
+    },
+    {
+      "name": "Spec-Driven Development",
+      "path": "skills/agent-skills/spec-driven-development/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/addyosmani/agent-skills",
+      "source_file": "skills/spec-driven-development/SKILL.md",
+      "version": {
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "date": "2026-12-03"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Phase 00–03: discovery, specification, planning and task decomposition"
+    },
+    {
+      "name": "Test-Driven Development",
+      "path": "skills/agent-skills/test-driven-development/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/addyosmani/agent-skills",
+      "source_file": "skills/test-driven-development/SKILL.md",
+      "version": {
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "date": "2026-12-03"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Implementation and verification phases"
+    },
+    {
+      "name": "Skills Concepts",
+      "path": "skills/crewai/skills-concepts.mdx",
+      "section": "skills",
+      "source_repository": "https://github.com/crewAIInc/crewAI",
+      "source_file": "docs/edge/en/concepts/skills-concepts.mdx",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT-style license; original retained",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/github-mcp-server/pull-request-code-review/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/github/github-mcp-server",
+      "source_file": "pkg/skills/catalog/skills/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/github-mcp-server/repository-health-review/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/github/github-mcp-server",
+      "source_file": "pkg/skills/catalog/skills/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Add Watch",
+      "path": "skills/graphify/graphify/references/add-watch.md",
+      "section": "skills",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "skills/graphify/references/add-watch.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Exports",
+      "path": "skills/graphify/graphify/references/exports.md",
+      "section": "skills",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "skills/graphify/references/exports.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Extraction Spec",
+      "path": "skills/graphify/graphify/references/extraction-spec.md",
+      "section": "skills",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "skills/graphify/references/extraction-spec.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Github And Merge",
+      "path": "skills/graphify/graphify/references/github-and-merge.md",
+      "section": "skills",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "skills/graphify/references/github-and-merge.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Hooks",
+      "path": "skills/graphify/graphify/references/hooks.md",
+      "section": "skills",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "skills/graphify/references/hooks.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Query",
+      "path": "skills/graphify/graphify/references/query.md",
+      "section": "skills",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "skills/graphify/references/query.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Transcribe",
+      "path": "skills/graphify/graphify/references/transcribe.md",
+      "section": "skills",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "skills/graphify/references/transcribe.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Update",
+      "path": "skills/graphify/graphify/references/update.md",
+      "section": "skills",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "skills/graphify/references/update.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/graphify/graphify/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/Graphify-Labs/graphify",
+      "source_file": "skills/graphify/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/mattpocock-skills/code-review/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/mattpocock/skills",
+      "source_file": "skills/engineering/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/mattpocock-skills/codebase-design/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/mattpocock/skills",
+      "source_file": "skills/engineering/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/mattpocock-skills/tdd/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/mattpocock/skills",
+      "source_file": "skills/engineering/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/modelcontextprotocol-servers/issue-triage/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": ".claude/skills/issue-triage/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT → Apache-2.0 transition notice in source LICENSE",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/obra-superpowers/test-driven-development/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/obra/superpowers",
+      "source_file": "skills/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/obra-superpowers/verification-before-completion/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/obra/superpowers",
+      "source_file": "skills/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/obra-superpowers/writing-plans/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/obra/superpowers",
+      "source_file": "skills/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "skills/README.md",
+      "section": "skills",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "skills/README.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/strix/api-security-testing/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/usestrix/strix",
+      "source_file": "skills/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SKILL",
+      "path": "skills/strix/owasp-top-10-testing/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/usestrix/strix",
+      "source_file": "skills/SKILL.md",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "Apache-2.0",
+      "orchestration_stage": "Curated skills reference asset; see source attribution ledger"
+    },
+    {
+      "name": "SOURCES",
+      "path": "SOURCES.md",
+      "section": "meta",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "SOURCES.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "Eslint.Base",
+      "path": "templates/create-t3-app/eslint.base.js",
+      "section": "templates",
+      "source_repository": "https://github.com/t3-oss/create-t3-app",
+      "source_file": "cli/template/eslint.base.js",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated templates reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Next.Config",
+      "path": "templates/create-t3-app/next.config.js",
+      "section": "templates",
+      "source_repository": "https://github.com/t3-oss/create-t3-app",
+      "source_file": "cli/template/next.config.js",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated templates reference asset; see source attribution ledger"
+    },
+    {
+      "name": "Package",
+      "path": "templates/create-t3-app/package.json",
+      "section": "templates",
+      "source_repository": "https://github.com/t3-oss/create-t3-app",
+      "source_file": "cli/template/package.json",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated templates reference asset; see source attribution ledger"
+    },
+    {
+      "name": "BaseTemplate.Test",
+      "path": "templates/nextjs-boilerplate/BaseTemplate.test.tsx",
+      "section": "templates",
+      "source_repository": "https://github.com/ixartz/Next-js-Boilerplate",
+      "source_file": "src/templates/BaseTemplate.test.tsx",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated templates reference asset; see source attribution ledger"
+    },
+    {
+      "name": "BaseTemplate",
+      "path": "templates/nextjs-boilerplate/BaseTemplate.tsx",
+      "section": "templates",
+      "source_repository": "https://github.com/ixartz/Next-js-Boilerplate",
+      "source_file": "src/templates/BaseTemplate.tsx",
+      "version": {
+        "commit": "not-recorded-in-historical-ledger",
+        "date": "not-recorded"
+      },
+      "license": "MIT",
+      "orchestration_stage": "Curated templates reference asset; see source attribution ledger"
+    },
+    {
+      "name": "README",
+      "path": "templates/README.md",
+      "section": "templates",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "templates/README.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
     }
   ],
   "import_batch": {
