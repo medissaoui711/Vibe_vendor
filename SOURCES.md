@@ -3,10 +3,11 @@
 Inventory scope: every tracked Git blob in the repository's `main` tree, including project documentation, registry/ledger metadata, imported reusable assets, and retained license texts.
 This file is maintained as a one-row-per-file ledger. `registry.json` contains the matching machine-readable path inventory.
 
-Inventory snapshot: 2026-12-13. Expected tracked file count: 186.
+Inventory snapshot: 2026-12-13. Expected tracked file count: 187.
 
 | Repository path | Section | Source repository | Original source file | Pinned commit | Pinned date | License / status |
 |---|---|---|---|---|---|---|
+| .github/workflows/test-mcp-servers.yml | mcps | https://github.com/medissaoui711/Vibe_vendor | .github/workflows/test-mcp-servers.yml | working-tree | 2026-12-13 | Project-authored workflow |
 | agents/addyosmani-agent-skills/agents/code-reviewer.md | agents | https://github.com/addyosmani/agent-skills | agents/code-reviewer.md | not-recorded-in-historical-ledger | not-recorded | MIT |
 | agents/addyosmani-agent-skills/agents/security-auditor.md | agents | https://github.com/addyosmani/agent-skills | agents/security-auditor.md | not-recorded-in-historical-ledger | not-recorded | MIT |
 | agents/centminmod-claude-setup/ux-design-expert.md | agents | https://github.com/centminmod/my-claude-code-setup | .claude/agents/ux-design-expert.md | not-recorded-in-historical-ledger | not-recorded | MIT |
@@ -200,4 +201,4 @@ Historical attribution records did not preserve exact upstream commit SHAs or da
 
 Project-authored repository metadata files are attributed to this repository and marked `working-tree` at this inventory snapshot.
 
-Imported upstream runtime source files were not modified. Two npm package-lock.json files were generated from the pinned upstream monorepo lockfile for the vendored Filesystem and Memory packages. IVA-003 added the project-authored MCP test-scope document; no build or runtime test was run.
+Imported upstream runtime source files were not modified. Two npm package-lock.json files were generated from the pinned upstream monorepo lockfile for the vendored Filesystem and Memory packages. IVA-003 added the project-authored MCP test-scope document. IVA-004-B added the GitHub Actions smoke workflow and recorded its results in TEST_RESULT.md: Fetch passed; Filesystem, Memory and Git failed with a captured ExceptionGroup.
