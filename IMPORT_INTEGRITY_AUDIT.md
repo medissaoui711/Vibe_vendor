@@ -28,7 +28,7 @@
 
 | ID | Severity | Finding | Required resolution |
 |---|---|---|---|
-| IVA-001 | Medium | Historical source ledger and current registry are not reconciled item-by-item. | Compare every registered path and every ledger destination against the actual repository tree; resolve missing or stale records. |
+| IVA-001 | Resolved | Reconciled all tracked Git blobs against `registry.json` and the file-level `SOURCES.md` ledger. | Verified 182 actual files = 182 registry records = 182 source-ledger rows; all path set differences are empty. |
 | IVA-002 | Medium | Filesystem and Memory have no package-level npm lockfiles. | Generate and review package-specific lockfiles in a controlled Node 24+ environment; then switch documented installation to `npm ci`. |
 | IVA-003 | Medium | Upstream tests were excluded from the curated runtime import. | Run downstream compile/build checks and, if full upstream test confidence is required, import only the minimum test dependencies/fixtures in a separately approved scope. |
 | IVA-004 | High | Runtime build and execution have not been performed in this audit environment. | Execute builds and smoke tests in an isolated environment with scoped filesystem/Git permissions and record exact tool versions/results. |
@@ -36,3 +36,16 @@
 ## Verification boundary
 
 This is a static repository metadata audit. It does **not** certify successful builds, runtime behavior, security testing, or production readiness. No dependencies were installed, no server was started, and no upstream tests were run.
+
+
+## IVA-001 closure — 2026-12-13
+
+- Actual tracked Git blobs on `main`: **182**.
+- `registry.json` records: **182**.
+- File-level `SOURCES.md` records: **182**.
+- Duplicate paths in either manifest: **0**.
+- Actual-vs-registry, actual-vs-sources, and registry-vs-sources path differences: **0**.
+- The tree response was complete (`truncated=false`).
+- Some historical imports did not retain individual upstream source paths or pinned commit/date metadata. Such gaps are explicitly marked as unrecorded rather than guessed; they do not affect the exact destination-path inventory reconciliation.
+
+IVA-001 is closed. IVA-002, IVA-003 and IVA-004 remain outside the scope of this change and were not executed.
