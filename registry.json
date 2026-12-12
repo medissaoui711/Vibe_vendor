@@ -2380,6 +2380,32 @@
       },
       "license": "Project-authored",
       "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "Filesystem npm dependency lock",
+      "path": "mcps/reference-servers/runtime/src/filesystem/package-lock.json",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "package-lock.json (dependency graph subset for src/filesystem)",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Generated dependency lock metadata; dependency licenses are recorded in lock entries",
+      "orchestration_stage": "Reproducible installation of the vendored Filesystem MCP runtime"
+    },
+    {
+      "name": "Memory npm dependency lock",
+      "path": "mcps/reference-servers/runtime/src/memory/package-lock.json",
+      "section": "mcps",
+      "source_repository": "https://github.com/modelcontextprotocol/servers",
+      "source_file": "package-lock.json (dependency graph subset for src/memory)",
+      "version": {
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "date": "2026-12-11"
+      },
+      "license": "Generated dependency lock metadata; dependency licenses are recorded in lock entries",
+      "orchestration_stage": "Reproducible installation of the vendored Memory MCP runtime"
     }
   ],
   "import_batch": {
