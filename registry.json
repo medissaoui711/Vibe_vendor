@@ -1,0 +1,15 @@
+{
+  "sections": [
+    "skills",
+    "agents",
+    "commands",
+    "mcps",
+    "settings",
+    "hooks",
+    "mods",
+    "loops",
+    "templates",
+    "sandboxes",
+    "plugins"
+  ]
+}
