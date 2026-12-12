@@ -16,6 +16,19 @@
   ],
   "items": [
     {
+      "name": "IVA-004 MCP GitHub Actions smoke workflow",
+      "path": ".github/workflows/test-mcp-servers.yml",
+      "section": "mcps",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": ".github/workflows/test-mcp-servers.yml",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored workflow",
+      "orchestration_stage": "IVA-004-B isolated GitHub Actions smoke execution for Filesystem, Memory, Git and Fetch within TEST_SCOPE.md."
+    },
+    {
       "name": "Code Reviewer",
       "path": "agents/addyosmani-agent-skills/agents/code-reviewer.md",
       "section": "agents",
@@ -1690,7 +1703,7 @@
         "date": "2026-12-13"
       },
       "license": "Project-authored documentation",
-      "orchestration_stage": "IVA-004 bounded smoke-test execution record; all server tests blocked by runtime environment prerequisites."
+      "orchestration_stage": "IVA-004-B GitHub Actions results: Fetch passed; Filesystem, Memory and Git failed with captured ExceptionGroup; see TEST_RESULT.md."
     },
     {
       "name": "MCP reference servers IVA-003 test scope",
