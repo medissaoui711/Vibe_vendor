@@ -179,7 +179,7 @@
         "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
         "date": "2026-12-11"
       },
-      "license": "MIT",
+      "license": "CC-BY-4.0 (documentation)",
       "orchestration_stage": "Repository inspection and controlled Git operations"
     },
     {
@@ -192,7 +192,7 @@
         "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
         "date": "2026-12-11"
       },
-      "license": "MIT",
+      "license": "CC-BY-4.0 (documentation)",
       "orchestration_stage": "Repository inspection and controlled Git operations; enforce --repository confinement"
     },
     {
