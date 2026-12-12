@@ -1,4 +1,7 @@
 {
+  "name": "Vibe Vendor",
+  "type": "curated-registry",
+  "last_import": "2026-12-12",
   "sections": [
     "skills",
     "agents",
@@ -11,5 +14,26 @@
     "templates",
     "sandboxes",
     "plugins"
-  ]
+  ],
+  "source_index": "SOURCES.md",
+  "import_batch": {
+    "branch": "curated-import-2026-12-12",
+    "mode": "selected-reusable-files",
+    "source_repositories_with_assets": 27,
+    "excluded_repositories": [
+      {
+        "repository": "21st-dev/magic-mcp",
+        "reason": "ISC license did not meet the earlier MIT/Apache-2.0 requirement"
+      },
+      {
+        "repository": "langchain-ai/langgraph",
+        "reason": "No standalone dependency-complete reusable file selected in this batch"
+      },
+      {
+        "repository": "obra/superpowers-marketplace",
+        "reason": "No standalone reusable asset selected in this batch"
+      }
+    ],
+    "license_files_directory": "licenses/"
+  }
 }

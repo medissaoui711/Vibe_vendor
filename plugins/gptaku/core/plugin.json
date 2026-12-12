@@ -1,0 +1,18 @@
+{
+  "name": "gptaku-core",
+  "version": "0.3.1",
+  "description": "Shared base for gptaku plugins — routes each request to the matching gptaku skill (and, after /gptaku-core:setup, your own skills) before native WebSearch/WebFetch. Installed automatically as a dependency.",
+  "author": {
+    "name": "fivetaku",
+    "url": "https://github.com/fivetaku"
+  },
+  "homepage": "https://github.com/fivetaku/gptaku_plugins",
+  "repository": "https://github.com/fivetaku/gptaku_plugins",
+  "license": "MIT",
+  "keywords": [
+    "router",
+    "skills",
+    "hooks",
+    "gptaku"
+  ]
+}
