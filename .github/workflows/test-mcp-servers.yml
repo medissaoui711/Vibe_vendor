@@ -69,8 +69,9 @@ jobs:
           import json
           import os
           import subprocess
+          import sys
           import tempfile
-import traceback
+          import traceback
           from pathlib import Path
 
           from mcp import ClientSession, StdioServerParameters
@@ -91,9 +92,21 @@ import traceback
                   raise AssertionError(f"{name} returned isError: {text_content(result)}")
               return {"tool": name, "response": text_content(result)}
 
-          async def execute_server(params, expected_tools, operation):
-              async with stdio_client(params) as (read_stream, write_stream):
-                  async with ClientSession(read_stream, write_stream) as session:
+          class TeeReadStream:
+              def __init__(self, stream, capture):
+                  self.stream = stream
+                  self.capture = capture
+
+              async def receive(self):
+                  item = await self.stream.receive()
+                  self.capture.write(repr(getattr(item, "data", item)) + chr(10))
+                  self.capture.flush()
+                  return item
+
+          async def execute_server(params, expected_tools, operation, stdout_capture, stderr_capture):
+              async with stdio_client(params, errlog=stderr_capture) as (read_stream, write_stream):
+                  traced_stdout = TeeReadStream(read_stream, stdout_capture)
+                  async with ClientSession(traced_stdout, write_stream) as session:
                       await session.initialize()
                       listed = await session.list_tools()
                       names = [tool.name for tool in listed.tools]
@@ -109,25 +122,50 @@ import traceback
 
           async def record(name, factory):
               cleanup = None
+              stdout_capture = tempfile.TemporaryFile(mode="w+t", encoding="utf-8")
+              stderr_capture = tempfile.TemporaryFile(mode="w+t", encoding="utf-8")
+              params = None
               try:
                   params, expected_tools, operation, cleanup = factory()
-                  snapshot = await execute_server(params, expected_tools, operation)
+                  command = [params.command, *(params.args or [])]
+                  print(f"[{name}] COMMAND: {json.dumps(command)}", flush=True)
+                  print(f"[{name}] CWD: {getattr(params, 'cwd', None)}", flush=True)
+                  snapshot = await execute_server(
+                      params, expected_tools, operation, stdout_capture, stderr_capture
+                  )
                   RESULTS.append({
                       "server": name,
                       "status": "PASS",
+                      "command": command,
+                      "stdout": stdout_capture.getvalue(),
+                      "stderr": stderr_capture.getvalue(),
                       "error": None,
                       "snapshot": snapshot,
                   })
-              except Exception as exc:
+              except BaseException as exc:
+                  error_text = "".join(
+                      traceback.format_exception(type(exc), exc, exc.__traceback__, chain=True)
+                  )
+                  print(f"[{name}] FULL TRACEBACK (including nested ExceptionGroup exceptions):", file=sys.stderr, flush=True)
+                  print(error_text, file=sys.stderr, flush=True)
+                  print(f"[{name}] SERVER STDOUT / MCP PROTOCOL BYTES BEFORE FAILURE:", file=sys.stderr, flush=True)
+                  print(stdout_capture.getvalue(), file=sys.stderr, flush=True)
+                  print(f"[{name}] SERVER STDERR BEFORE FAILURE:", file=sys.stderr, flush=True)
+                  print(stderr_capture.getvalue(), file=sys.stderr, flush=True)
                   RESULTS.append({
                       "server": name,
                       "status": "FAIL",
-                      "error": "".join(traceback.format_exception(exc)),
+                      "command": [params.command, *(params.args or [])] if params else None,
+                      "stdout": stdout_capture.getvalue(),
+                      "stderr": stderr_capture.getvalue(),
+                      "error": error_text,
                       "snapshot": None,
                   })
               finally:
                   if cleanup is not None:
                       cleanup()
+                  stdout_capture.close()
+                  stderr_capture.close()
 
           def filesystem_factory():
               temp = tempfile.TemporaryDirectory(prefix="iva004-filesystem-")
