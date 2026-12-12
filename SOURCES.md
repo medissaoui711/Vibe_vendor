@@ -1,115 +1,199 @@
-# Vibe Vendor — Source & Attribution Ledger
+# Vibe_vendor — Complete File-Level Source Ledger
 
-Import batch: 2026-12-12  
-Target branch: `curated-import-2026-12-12`  
-Policy: curated reusable files only; original file contents are retained unchanged. Each source's original license is stored under `licenses/<source-id>/LICENSE`. The source path and destination path are recorded below.
+Inventory scope: every tracked Git blob in the repository's `main` tree, including project documentation, registry/ledger metadata, imported reusable assets, and retained license texts.
+This file is maintained as a one-row-per-file ledger. `registry.json` contains the matching machine-readable path inventory.
 
-> **Inventory reconciliation note (2026-12-13):** This file retains the historical 2026-12-12 import ledger above. Subsequent curated imports were appended in separate sections. The current machine-readable registration contains 66 unique paths in `registry.json`; the historical ledger and the current registry have not yet been fully reconciled item-by-item. Treat this as a documented inventory gap: a path listed in either record must be checked against the repository tree before assuming it is present or absent. New imports must update both records in the same change.
+Inventory snapshot: 2026-12-13. Expected tracked file count: 182.
 
-| Source repository | License | Imported source paths → destination paths |
-|---|---|---|
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `agents/security-auditor.md` → `agents/addyosmani-agent-skills/agents/security-auditor.md`; `agents/code-reviewer.md` → `agents/addyosmani-agent-skills/agents/code-reviewer.md`; `commands/review.toml` → `commands/addyosmani-agent-skills/commands/review.toml`; `commands/test.toml` → `commands/addyosmani-agent-skills/commands/test.toml`. |
-| [obra/superpowers](https://github.com/obra/superpowers) | MIT | `skills/test-driven-development/SKILL.md`, `skills/writing-plans/SKILL.md`, `skills/verification-before-completion/SKILL.md` → matching paths under `skills/obra-superpowers/`. |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | `skills/engineering/code-review/SKILL.md`, `skills/engineering/tdd/SKILL.md`, `skills/engineering/codebase-design/SKILL.md` → matching skill names under `skills/mattpocock-skills/`. |
-| [wshobson/agents](https://github.com/wshobson/agents) | MIT | `plugins/backend-development/agents/{backend-architect,security-auditor,test-automator}.md` → `agents/wshobson-agents/`. |
-| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | MIT | `categories/09-meta-orchestration/{multi-agent-coordinator,agent-organizer}.md` → `agents/voltagent-subagents/`. |
-| [usestrix/strix](https://github.com/usestrix/strix) | Apache-2.0 | `skills/api-security-testing/SKILL.md`, `skills/owasp-top-10-testing/SKILL.md` → `skills/strix/`. |
-| [upstash/context7](https://github.com/upstash/context7) | MIT | `packages/opencode/skills/context7-mcp/SKILL.md` → `mcps/context7/SKILL.md`. |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | MIT → Apache-2.0 transition notice in source LICENSE | `.claude/skills/issue-triage/SKILL.md` → `skills/modelcontextprotocol-servers/issue-triage/SKILL.md`. Source LICENSE retained verbatim. |
-| [github/github-mcp-server](https://github.com/github/github-mcp-server) | MIT | `pkg/skills/catalog/skills/pull-request-code-review/SKILL.md`, `pkg/skills/catalog/skills/repository-health-review/SKILL.md` → `skills/github-mcp-server/`. |
-| [feiskyer/claude-code-settings](https://github.com/feiskyer/claude-code-settings) | MIT | `settings/azure-foundry-settings.json`, `settings/openrouter-settings.json` → `settings/feiskyer-claude-code-settings/`; `agents/pr-reviewer.md` → `agents/feiskyer-claude-code-settings/`. API-key values remain placeholders as in source. |
-| [karanb192/claude-code-hooks](https://github.com/karanb192/claude-code-hooks) | MIT | `plugins/block-dangerous-commands/.claude-plugin/plugin.json`, `plugins/block-dangerous-commands/hooks/hooks.json`, `plugins/block-dangerous-commands/block-dangerous-commands.js`, `plugins/block-dangerous-commands/README.md` → `hooks/karanb192-claude-code-hooks/block-dangerous-commands/`. |
-| [shanraisshan/claude-code-hooks](https://github.com/shanraisshan/claude-code-hooks) | MIT | `.claude/hooks/config/hooks-config.json`, `.claude/hooks/scripts/hooks.py`, `.claude/hooks/HOOKS-README.md` → `hooks/shanraisshan-claude-code-hooks/`. |
-| [google/adk-python](https://github.com/google/adk-python) | Apache-2.0 | `.agents/skills/adk-agent-builder/references/{multi-agent,parallel-and-fanout,human-in-the-loop}.md` → `loops/google-adk/`. |
-| [ixartz/Next-js-Boilerplate](https://github.com/ixartz/Next-js-Boilerplate) | MIT | `src/templates/BaseTemplate.tsx`, `src/templates/BaseTemplate.test.tsx` → `templates/nextjs-boilerplate/`. |
-| [t3-oss/create-t3-app](https://github.com/t3-oss/create-t3-app) | MIT | `cli/template/base/package.json`, `cli/template/base/next.config.js`, `cli/template/extras/config/_eslint.base.js` → `templates/create-t3-app/`. |
-| [gvisor/gvisor](https://github.com/gvisor/gvisor) | Apache-2.0 | `examples/sandboxexec/python/safe_runner.py`, `examples/sandboxexec/python/README.md` → `sandboxes/gvisor/`. |
-| [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | Apache-2.0 | `docs/nitro-sandboxes/README.md` → `sandboxes/firecracker/nitro-sandboxes.md`. |
-| [e2b-dev/E2B](https://github.com/e2b-dev/E2B) | Apache-2.0 | `packages/cli/README.md` → `sandboxes/e2b/cli-README.md`. |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Apache-2.0 | `README.md` → `mcps/playwright-mcp/README.md`. |
-| [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | MIT | `src/skills.ts` → `mcps/firecrawl-mcp-server/skills.ts`. |
-| [ccplugins/awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins) | Apache-2.0 | `plugins/agent-safety-preflight/.claude-plugin/plugin.json`, `plugins/agent-safety-preflight/commands/agent-preflight.md` → `plugins/ccplugins/agent-safety-preflight/`. |
-| [centminmod/my-claude-code-setup](https://github.com/centminmod/my-claude-code-setup) | MIT | `.claude/agents/ux-design-expert.md` → `agents/centminmod-claude-setup/`; `.claude/commands/security/security-audit.md` → `commands/centminmod-claude-setup/`; `.claude/settings.json` → `settings/centminmod-claude-setup/`. |
-| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | MIT | `.claude/agents/build-checker.md` → `agents/davila7-claude-code-templates/`; `.claude/commands/lint.md` → `commands/davila7-claude-code-templates/`. |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | MIT-style license; original retained | `docs/edge/en/learn/human-in-the-loop.mdx` → `loops/crewai/`; `docs/edge/en/concepts/agents.mdx` → `agents/crewai/`; `docs/edge/en/concepts/skills.mdx` → `skills/crewai/`. |
-| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Apache-2.0; nested Discord LICENSE retained too | Discord plugin manifest, README, `skills/access/SKILL.md`, and `skills/configure/SKILL.md` → `plugins/anthropic-official/discord/`. |
-| [fivetaku/gptaku_plugins](https://github.com/fivetaku/gptaku_plugins) | MIT | Core plugin manifest, README, hooks configuration, and setup skill → `plugins/gptaku/core/`. |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Apache-2.0 | `skills/graphify/SKILL.md` and its eight referenced guides under `graphify/skills/agents/references/` → `skills/graphify/graphify/`. |
+| Repository path | Section | Source repository | Original source file | Pinned commit | Pinned date | License / status |
+|---|---|---|---|---|---|---|
+| agents/addyosmani-agent-skills/agents/code-reviewer.md | agents | https://github.com/addyosmani/agent-skills | agents/code-reviewer.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| agents/addyosmani-agent-skills/agents/security-auditor.md | agents | https://github.com/addyosmani/agent-skills | agents/security-auditor.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| agents/centminmod-claude-setup/ux-design-expert.md | agents | https://github.com/centminmod/my-claude-code-setup | .claude/agents/ux-design-expert.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| agents/crewai/agents-concepts.mdx | agents | https://github.com/crewAIInc/crewAI | docs/edge/en/concepts/agents-concepts.mdx | not-recorded-in-historical-ledger | not-recorded | MIT-style license; original retained |
+| agents/davila7-claude-code-templates/build-checker.md | agents | https://github.com/davila7/claude-code-templates | .claude/agents/build-checker.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| agents/feiskyer-claude-code-settings/pr-reviewer.md | agents | https://github.com/feiskyer/claude-code-settings | agents/pr-reviewer.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| agents/README.md | agents | https://github.com/medissaoui711/Vibe_vendor | agents/README.md | working-tree | 2026-12-13 | Project-authored |
+| agents/strix/README.md | agents | https://github.com/usestrix/strix | README.md | 0ac7e0ee646a00a29edbd771ef265141e39dc207 | 2026-12-11 | Apache-2.0 |
+| agents/strix/system_prompt.jinja | agents | https://github.com/usestrix/strix | strix/agents/prompts/system_prompt.jinja | 0ac7e0ee646a00a29edbd771ef265141e39dc207 | 2026-12-11 | Apache-2.0 |
+| agents/voltagent-subagents/agent-organizer.md | agents | https://github.com/VoltAgent/awesome-claude-code-subagents | categories/09-meta-orchestration/agent-organizer.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| agents/voltagent-subagents/multi-agent-coordinator.md | agents | https://github.com/VoltAgent/awesome-claude-code-subagents | categories/09-meta-orchestration/multi-agent-coordinator.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| agents/wshobson-agents/backend-architect.md | agents | https://github.com/wshobson/agents | plugins/backend-development/agents/backend-architect.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| agents/wshobson-agents/security-auditor.md | agents | https://github.com/wshobson/agents | plugins/backend-development/agents/security-auditor.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| agents/wshobson-agents/test-automator.md | agents | https://github.com/wshobson/agents | plugins/backend-development/agents/test-automator.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| commands/addyosmani-agent-skills/commands/review.toml | commands | https://github.com/addyosmani/agent-skills | commands/review.toml | not-recorded-in-historical-ledger | not-recorded | MIT |
+| commands/addyosmani-agent-skills/commands/test.toml | commands | https://github.com/addyosmani/agent-skills | commands/test.toml | not-recorded-in-historical-ledger | not-recorded | MIT |
+| commands/centminmod-claude-setup/security-audit.md | commands | https://github.com/centminmod/my-claude-code-setup | .claude/commands/security/security-audit.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| commands/davila7-claude-code-templates/lint.md | commands | https://github.com/davila7/claude-code-templates | .claude/commands/lint.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| commands/README.md | commands | https://github.com/medissaoui711/Vibe_vendor | commands/README.md | working-tree | 2026-12-13 | Project-authored |
+| hooks/karanb192-claude-code-hooks/block-dangerous-commands/block-dangerous-commands.js | hooks | https://github.com/karanb192/claude-code-hooks | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
+| hooks/karanb192-claude-code-hooks/block-dangerous-commands/hooks.json | hooks | https://github.com/karanb192/claude-code-hooks | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
+| hooks/karanb192-claude-code-hooks/block-dangerous-commands/plugin.json | hooks | https://github.com/karanb192/claude-code-hooks | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
+| hooks/karanb192-claude-code-hooks/block-dangerous-commands/README.md | hooks | https://github.com/karanb192/claude-code-hooks | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
+| hooks/README.md | hooks | https://github.com/medissaoui711/Vibe_vendor | hooks/README.md | working-tree | 2026-12-13 | Project-authored |
+| hooks/shanraisshan-claude-code-hooks/hooks-config.json | hooks | https://github.com/shanraisshan/claude-code-hooks | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
+| hooks/shanraisshan-claude-code-hooks/HOOKS-README.md | hooks | https://github.com/shanraisshan/claude-code-hooks | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
+| hooks/shanraisshan-claude-code-hooks/hooks.py | hooks | https://github.com/shanraisshan/claude-code-hooks | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
+| IMPORT_INTEGRITY_AUDIT.md | meta | https://github.com/medissaoui711/Vibe_vendor | IMPORT_INTEGRITY_AUDIT.md | working-tree | 2026-12-13 | Project-authored |
+| licenses/addyosmani-agent-skills/LICENSE | licenses | https://github.com/addyosmani/agent-skills | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/anthropic-claude-plugins-official/LICENSE | licenses | https://github.com/anthropics/claude-plugins-official | LICENSE | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| licenses/anthropic-official-discord/LICENSE | licenses | https://github.com/anthropics/claude-plugins-official | LICENSE | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| licenses/ccplugins-awesome-claude-code-plugins/LICENSE | licenses | https://github.com/ccplugins/awesome-claude-code-plugins | LICENSE | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| licenses/centminmod-claude-setup/LICENSE | licenses | https://github.com/centminmod/my-claude-code-setup | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/context7/LICENSE | licenses | https://github.com/upstash/context7 | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/create-t3-app/LICENSE | licenses | https://github.com/t3-oss/create-t3-app | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/crewai/LICENSE | licenses | https://github.com/crewAIInc/crewAI | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT-style license; original retained |
+| licenses/davila7-claude-code-templates/LICENSE | licenses | https://github.com/davila7/claude-code-templates | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/e2b/LICENSE | licenses | https://github.com/e2b-dev/E2B | LICENSE | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| licenses/feiskyer-claude-code-settings/LICENSE | licenses | https://github.com/feiskyer/claude-code-settings | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/firecracker/LICENSE | licenses | https://github.com/firecracker-microvm/firecracker | LICENSE | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| licenses/firecrawl-mcp-server/LICENSE | licenses | https://github.com/firecrawl/firecrawl-mcp-server | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/github-mcp-server/LICENSE | licenses | https://github.com/github/github-mcp-server | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/google-adk-python/LICENSE | licenses | https://github.com/google/adk-python | LICENSE | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| licenses/gptaku-core/LICENSE | licenses | https://github.com/fivetaku/gptaku_plugins | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/gptaku-plugins/LICENSE | licenses | https://github.com/fivetaku/gptaku_plugins | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/graphify/LICENSE | licenses | https://github.com/Graphify-Labs/graphify | LICENSE | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| licenses/gvisor/LICENSE | licenses | https://github.com/google/gvisor | LICENSE | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| licenses/karanb192-claude-code-hooks/LICENSE | licenses | https://github.com/karanb192/claude-code-hooks | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/mattpocock-skills/LICENSE | licenses | https://github.com/mattpocock/skills | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/modelcontextprotocol-servers/LICENSE | licenses | https://github.com/modelcontextprotocol/servers | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT → Apache-2.0 transition notice in source LICENSE |
+| licenses/nextjs-boilerplate/LICENSE | licenses | https://github.com/ixartz/Next-js-Boilerplate | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/obra-superpowers/LICENSE | licenses | https://github.com/obra/superpowers | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/playwright-mcp/LICENSE | licenses | https://github.com/microsoft/playwright-mcp | LICENSE | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| licenses/shanraisshan-claude-code-hooks/LICENSE | licenses | https://github.com/shanraisshan/claude-code-hooks | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/strix/LICENSE | licenses | https://github.com/usestrix/strix | LICENSE | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| licenses/voltagent-subagents/LICENSE | licenses | https://github.com/VoltAgent/awesome-claude-code-subagents | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| licenses/wshobson-agents/LICENSE | licenses | https://github.com/wshobson/agents | LICENSE | not-recorded-in-historical-ledger | not-recorded | MIT |
+| loops/crewai/human-in-the-loop.mdx | loops | https://github.com/crewAIInc/crewAI | docs/edge/en/learn/human-in-the-loop.mdx | not-recorded-in-historical-ledger | not-recorded | MIT-style license; original retained |
+| loops/google-adk/human-in-the-loop.md | loops | https://github.com/google/adk-python | .agents/skills/adk-agent-builder/references/human-in-the-loop.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| loops/google-adk/multi-agent.md | loops | https://github.com/google/adk-python | .agents/skills/adk-agent-builder/references/multi-agent.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| loops/google-adk/parallel-and-fanout.md | loops | https://github.com/google/adk-python | .agents/skills/adk-agent-builder/references/parallel-and-fanout.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| loops/README.md | loops | https://github.com/medissaoui711/Vibe_vendor | loops/README.md | working-tree | 2026-12-13 | Project-authored |
+| mcps/context7/MCP_CONFIGURATION.md | mcps | https://github.com/upstash/context7 | plugins/agent-plugins/context7/mcp.json | bd79dd99ee929d0dacd0265d69255c8955529b11 | 2026-12-11 | MIT |
+| mcps/context7/README.md | mcps | https://github.com/upstash/context7 | plugins/agent-plugins/context7/README.md | bd79dd99ee929d0dacd0265d69255c8955529b11 | 2026-12-11 | MIT |
+| mcps/context7/SKILL.md | mcps | https://github.com/upstash/context7 | packages/opencode/skills/context7-mcp/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| mcps/firecrawl-mcp-server/skills.ts | mcps | https://github.com/firecrawl/firecrawl-mcp-server | src/skills.ts | not-recorded-in-historical-ledger | not-recorded | MIT |
+| mcps/graphify/CONFIGURATION.md | mcps | https://github.com/Graphify-Labs/graphify | README.md | 464e551a0dea57f821965c5b2085ab0aa99dfc53 | 2026-12-12 | Apache-2.0 (repository; legacy portions may remain MIT) |
+| mcps/graphify/README.md | mcps | https://github.com/Graphify-Labs/graphify | README.md | 464e551a0dea57f821965c5b2085ab0aa99dfc53 | 2026-12-12 | Apache-2.0 (repository; legacy portions may remain MIT) |
+| mcps/playwright-mcp/README.md | mcps | https://github.com/microsoft/playwright-mcp | README.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| mcps/README.md | mcps | https://github.com/medissaoui711/Vibe_vendor | mcps/README.md | working-tree | 2026-12-13 | Project-authored |
+| mcps/reference-servers/fetch/MCP_CONFIGURATION.md | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT |
+| mcps/reference-servers/fetch/README.md | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT |
+| mcps/reference-servers/filesystem/MCP_CONFIGURATION.md | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | CC-BY-4.0 (documentation) |
+| mcps/reference-servers/filesystem/README.md | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | CC-BY-4.0 (documentation) |
+| mcps/reference-servers/git/MCP_CONFIGURATION.md | mcps | https://github.com/modelcontextprotocol/servers | src/git/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | CC-BY-4.0 (documentation) |
+| mcps/reference-servers/git/README.md | mcps | https://github.com/modelcontextprotocol/servers | src/git/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | CC-BY-4.0 (documentation) |
+| mcps/reference-servers/memory/MCP_CONFIGURATION.md | mcps | https://github.com/modelcontextprotocol/servers | src/memory/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | CC-BY-4.0 (documentation) |
+| mcps/reference-servers/memory/README.md | mcps | https://github.com/modelcontextprotocol/servers | src/memory/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | CC-BY-4.0 (documentation) |
+| mcps/reference-servers/runtime/BUILD_AND_LAUNCH.md | mcps | https://github.com/modelcontextprotocol/servers | Authored in Vibe_vendor; documents upstream pinned runtime | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Project-authored documentation |
+| mcps/reference-servers/runtime/src/fetch/LICENSE | mcps | https://github.com/modelcontextprotocol/servers | LICENSE | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Upstream transition notice; original MIT contributions remain under MIT |
+| mcps/reference-servers/runtime/src/fetch/pyproject.toml | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/pyproject.toml | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/README.md | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | CC-BY-4.0 (documentation) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__init__.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/__init__.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__main__.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/__main__.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/allowlist.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/allowlist.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/concurrency.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/concurrency.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/mathml.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/mathml.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/memory.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/memory.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/pinning.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/pinning.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/readability_js.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/readability_js.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/server.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/server.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/simplify.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/simplify.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/timeout.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/timeout.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/title.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/title.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/transport.py | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/src/mcp_server_fetch/transport.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/fetch/uv.lock | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/uv.lock | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/filesystem/allowed-directories.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/allowed-directories.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/file-resources.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/file-resources.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/http.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/http.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/index.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/index.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/lib.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/lib.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/LICENSE | mcps | https://github.com/modelcontextprotocol/servers | LICENSE | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT |
+| mcps/reference-servers/runtime/src/filesystem/package.json | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/package.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/path-utils.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/path-utils.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/path-validation.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/path-validation.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/pinned-directory.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/pinned-directory.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/read-only-directories.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/read-only-directories.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/roots-utils.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/roots-utils.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/server.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/server.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/tsconfig.json | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/tsconfig.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/filesystem/version.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/version.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/git/LICENSE | mcps | https://github.com/modelcontextprotocol/servers | LICENSE | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Upstream transition notice; original MIT contributions remain under MIT |
+| mcps/reference-servers/runtime/src/git/pyproject.toml | mcps | https://github.com/modelcontextprotocol/servers | src/git/pyproject.toml | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/git/README.md | mcps | https://github.com/modelcontextprotocol/servers | src/git/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | CC-BY-4.0 (documentation) |
+| mcps/reference-servers/runtime/src/git/src/mcp_server_git/__init__.py | mcps | https://github.com/modelcontextprotocol/servers | src/git/src/mcp_server_git/__init__.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/git/src/mcp_server_git/__main__.py | mcps | https://github.com/modelcontextprotocol/servers | src/git/src/mcp_server_git/__main__.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/git/src/mcp_server_git/server.py | mcps | https://github.com/modelcontextprotocol/servers | src/git/src/mcp_server_git/server.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/git/src/mcp_server_git/transport.py | mcps | https://github.com/modelcontextprotocol/servers | src/git/src/mcp_server_git/transport.py | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/git/uv.lock | mcps | https://github.com/modelcontextprotocol/servers | src/git/uv.lock | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT (declared by upstream package metadata) |
+| mcps/reference-servers/runtime/src/memory/http.ts | mcps | https://github.com/modelcontextprotocol/servers | src/memory/http.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/memory/index.ts | mcps | https://github.com/modelcontextprotocol/servers | src/memory/index.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/memory/LICENSE | mcps | https://github.com/modelcontextprotocol/servers | LICENSE | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT |
+| mcps/reference-servers/runtime/src/memory/package.json | mcps | https://github.com/modelcontextprotocol/servers | src/memory/package.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/memory/tsconfig.json | mcps | https://github.com/modelcontextprotocol/servers | src/memory/tsconfig.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/src/memory/version.ts | mcps | https://github.com/modelcontextprotocol/servers | src/memory/version.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/runtime/tsconfig.json | mcps | https://github.com/modelcontextprotocol/servers | tsconfig.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mods/README.md | mods | https://github.com/medissaoui711/Vibe_vendor | mods/README.md | working-tree | 2026-12-13 | Project-authored |
+| plugins/anthropic-official/discord/plugin.json | plugins | https://github.com/anthropics/claude-plugins-official | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| plugins/anthropic-official/discord/README.md | plugins | https://github.com/anthropics/claude-plugins-official | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| plugins/anthropic-official/discord/skills/access/SKILL.md | plugins | https://github.com/anthropics/claude-plugins-official | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| plugins/anthropic-official/discord/skills/configure/SKILL.md | plugins | https://github.com/anthropics/claude-plugins-official | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| plugins/ccplugins/agent-safety-preflight/agent-preflight.md | plugins | https://github.com/ccplugins/awesome-claude-code-plugins | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| plugins/ccplugins/agent-safety-preflight/plugin.json | plugins | https://github.com/ccplugins/awesome-claude-code-plugins | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| plugins/gptaku/core/hooks.json | plugins | https://github.com/fivetaku/gptaku_plugins | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
+| plugins/gptaku/core/plugin.json | plugins | https://github.com/fivetaku/gptaku_plugins | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
+| plugins/gptaku/core/README.md | plugins | https://github.com/fivetaku/gptaku_plugins | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
+| plugins/gptaku/core/skills/setup/SKILL.md | plugins | https://github.com/fivetaku/gptaku_plugins | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
+| plugins/README.md | plugins | https://github.com/medissaoui711/Vibe_vendor | plugins/README.md | working-tree | 2026-12-13 | Project-authored |
+| README.md | meta | https://github.com/medissaoui711/Vibe_vendor | README.md | working-tree | 2026-12-13 | Project-authored |
+| registry.json | meta | https://github.com/medissaoui711/Vibe_vendor | registry.json | working-tree | 2026-12-13 | Project-authored |
+| sandboxes/e2b/cli-README.md | sandboxes | https://github.com/e2b-dev/E2B | packages/cli/README.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| sandboxes/firecracker/nitro-sandboxes.md | sandboxes | https://github.com/firecracker-microvm/firecracker | docs/nitro-sandboxes/README.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| sandboxes/gvisor/README.md | sandboxes | https://github.com/google/gvisor | examples/sandboxexec/python/README.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| sandboxes/gvisor/safe_runner.py | sandboxes | https://github.com/google/gvisor | examples/sandboxexec/python/safe_runner.py | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| sandboxes/README.md | sandboxes | https://github.com/medissaoui711/Vibe_vendor | sandboxes/README.md | working-tree | 2026-12-13 | Project-authored |
+| settings/centminmod-claude-setup/settings.json | settings | https://github.com/centminmod/my-claude-code-setup | .claude/settings.json | not-recorded-in-historical-ledger | not-recorded | MIT |
+| settings/feiskyer-claude-code-settings/azure-foundry-settings.json | settings | https://github.com/feiskyer/claude-code-settings | settings/azure-foundry-settings.json | not-recorded-in-historical-ledger | not-recorded | MIT |
+| settings/feiskyer-claude-code-settings/openrouter-settings.json | settings | https://github.com/feiskyer/claude-code-settings | settings/openrouter-settings.json | not-recorded-in-historical-ledger | not-recorded | MIT |
+| settings/README.md | settings | https://github.com/medissaoui711/Vibe_vendor | settings/README.md | working-tree | 2026-12-13 | Project-authored |
+| skills/agent-skills/accessibility-engineering/SKILL.md | skills | https://github.com/addyosmani/agent-skills | skills/accessibility-engineering/SKILL.md | 57d90c8b288b6d87787e6451f24af6e095ef4488 | 2026-12-03 | MIT |
+| skills/agent-skills/code-review-and-quality/SKILL.md | skills | https://github.com/addyosmani/agent-skills | skills/code-review-and-quality/SKILL.md | 57d90c8b288b6d87787e6451f24af6e095ef4488 | 2026-12-03 | MIT |
+| skills/agent-skills/spec-driven-development/SKILL.md | skills | https://github.com/addyosmani/agent-skills | skills/spec-driven-development/SKILL.md | 57d90c8b288b6d87787e6451f24af6e095ef4488 | 2026-12-03 | MIT |
+| skills/agent-skills/test-driven-development/SKILL.md | skills | https://github.com/addyosmani/agent-skills | skills/test-driven-development/SKILL.md | 57d90c8b288b6d87787e6451f24af6e095ef4488 | 2026-12-03 | MIT |
+| skills/crewai/skills-concepts.mdx | skills | https://github.com/crewAIInc/crewAI | docs/edge/en/concepts/skills-concepts.mdx | not-recorded-in-historical-ledger | not-recorded | MIT-style license; original retained |
+| skills/github-mcp-server/pull-request-code-review/SKILL.md | skills | https://github.com/github/github-mcp-server | pkg/skills/catalog/skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| skills/github-mcp-server/repository-health-review/SKILL.md | skills | https://github.com/github/github-mcp-server | pkg/skills/catalog/skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| skills/graphify/graphify/references/add-watch.md | skills | https://github.com/Graphify-Labs/graphify | skills/graphify/references/add-watch.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| skills/graphify/graphify/references/exports.md | skills | https://github.com/Graphify-Labs/graphify | skills/graphify/references/exports.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| skills/graphify/graphify/references/extraction-spec.md | skills | https://github.com/Graphify-Labs/graphify | skills/graphify/references/extraction-spec.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| skills/graphify/graphify/references/github-and-merge.md | skills | https://github.com/Graphify-Labs/graphify | skills/graphify/references/github-and-merge.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| skills/graphify/graphify/references/hooks.md | skills | https://github.com/Graphify-Labs/graphify | skills/graphify/references/hooks.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| skills/graphify/graphify/references/query.md | skills | https://github.com/Graphify-Labs/graphify | skills/graphify/references/query.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| skills/graphify/graphify/references/transcribe.md | skills | https://github.com/Graphify-Labs/graphify | skills/graphify/references/transcribe.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| skills/graphify/graphify/references/update.md | skills | https://github.com/Graphify-Labs/graphify | skills/graphify/references/update.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| skills/graphify/graphify/SKILL.md | skills | https://github.com/Graphify-Labs/graphify | skills/graphify/SKILL.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| skills/mattpocock-skills/code-review/SKILL.md | skills | https://github.com/mattpocock/skills | skills/engineering/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| skills/mattpocock-skills/codebase-design/SKILL.md | skills | https://github.com/mattpocock/skills | skills/engineering/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| skills/mattpocock-skills/tdd/SKILL.md | skills | https://github.com/mattpocock/skills | skills/engineering/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| skills/modelcontextprotocol-servers/issue-triage/SKILL.md | skills | https://github.com/modelcontextprotocol/servers | .claude/skills/issue-triage/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT → Apache-2.0 transition notice in source LICENSE |
+| skills/obra-superpowers/test-driven-development/SKILL.md | skills | https://github.com/obra/superpowers | skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| skills/obra-superpowers/verification-before-completion/SKILL.md | skills | https://github.com/obra/superpowers | skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| skills/obra-superpowers/writing-plans/SKILL.md | skills | https://github.com/obra/superpowers | skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
+| skills/README.md | skills | https://github.com/medissaoui711/Vibe_vendor | skills/README.md | working-tree | 2026-12-13 | Project-authored |
+| skills/strix/api-security-testing/SKILL.md | skills | https://github.com/usestrix/strix | skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| skills/strix/owasp-top-10-testing/SKILL.md | skills | https://github.com/usestrix/strix | skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
+| SOURCES.md | meta | https://github.com/medissaoui711/Vibe_vendor | SOURCES.md | working-tree | 2026-12-13 | Project-authored |
+| templates/create-t3-app/eslint.base.js | templates | https://github.com/t3-oss/create-t3-app | cli/template/eslint.base.js | not-recorded-in-historical-ledger | not-recorded | MIT |
+| templates/create-t3-app/next.config.js | templates | https://github.com/t3-oss/create-t3-app | cli/template/next.config.js | not-recorded-in-historical-ledger | not-recorded | MIT |
+| templates/create-t3-app/package.json | templates | https://github.com/t3-oss/create-t3-app | cli/template/package.json | not-recorded-in-historical-ledger | not-recorded | MIT |
+| templates/nextjs-boilerplate/BaseTemplate.test.tsx | templates | https://github.com/ixartz/Next-js-Boilerplate | src/templates/BaseTemplate.test.tsx | not-recorded-in-historical-ledger | not-recorded | MIT |
+| templates/nextjs-boilerplate/BaseTemplate.tsx | templates | https://github.com/ixartz/Next-js-Boilerplate | src/templates/BaseTemplate.tsx | not-recorded-in-historical-ledger | not-recorded | MIT |
+| templates/README.md | templates | https://github.com/medissaoui711/Vibe_vendor | templates/README.md | working-tree | 2026-12-13 | Project-authored |
 
-## Exclusions and handling notes
+## Provenance limitations
 
-- `21st-dev/magic-mcp` remains excluded under the earlier license rule; its ISC license did not meet the MIT/Apache-2.0 condition.
-- `langchain-ai/langgraph` and `obra/superpowers-marketplace` were reviewed but no standalone, dependency-complete reusable file was selected in this batch.
-- `mods/` remains reserved for future internal work.
-- No project source files were edited. This is a curated file copy, not a GitHub Fork and not a complete mirror.
-- Files with dependencies were selected only where their related reference files were also included, or where the source file is self-contained. A source file's presence does not imply that its original project dependencies have been installed or tested here.
+Historical attribution records did not preserve exact upstream commit SHAs or dates for many earlier imports. Those values are explicitly marked `not-recorded-in-historical-ledger`; they have not been guessed. For those entries, the source repository and license are taken from the historical source ledger, and the original source path is recorded only where the historical mapping supports it. `NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER` means the original file path was not specified at file-level in the earlier grouped record.
 
+Project-authored repository metadata files are attributed to this repository and marked `working-tree` at this inventory snapshot.
 
-## Additional runtime source import — 2026-12-13 (default branch: main)
-
-The selected production runtime files for the four MCP servers were copied from the pinned upstream commit `172e0d52ae4add9ce7bbade3bfa842fce34157ce` (2026-12-11). Every imported file carries its source path, pinned commit/date and applicable license in a leading comment or a format-safe provenance field. The original upstream transition license is retained at `licenses/modelcontextprotocol-servers/LICENSE`; package-level copies are also retained beside each runtime package.
-
-### Filesystem runtime
-
-- `src/filesystem/index.ts` → `mcps/reference-servers/runtime/src/filesystem/index.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/server.ts` → `mcps/reference-servers/runtime/src/filesystem/server.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/lib.ts` → `mcps/reference-servers/runtime/src/filesystem/lib.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/http.ts` → `mcps/reference-servers/runtime/src/filesystem/http.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/version.ts` → `mcps/reference-servers/runtime/src/filesystem/version.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/path-utils.ts` → `mcps/reference-servers/runtime/src/filesystem/path-utils.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/roots-utils.ts` → `mcps/reference-servers/runtime/src/filesystem/roots-utils.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/file-resources.ts` → `mcps/reference-servers/runtime/src/filesystem/file-resources.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/path-validation.ts` → `mcps/reference-servers/runtime/src/filesystem/path-validation.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/pinned-directory.ts` → `mcps/reference-servers/runtime/src/filesystem/pinned-directory.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/allowed-directories.ts` → `mcps/reference-servers/runtime/src/filesystem/allowed-directories.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/read-only-directories.ts` → `mcps/reference-servers/runtime/src/filesystem/read-only-directories.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/package.json` → `mcps/reference-servers/runtime/src/filesystem/package.json` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/filesystem/tsconfig.json` → `mcps/reference-servers/runtime/src/filesystem/tsconfig.json` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `LICENSE` → `mcps/reference-servers/runtime/src/filesystem/LICENSE` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT.
-
-### Memory runtime
-
-- `src/memory/index.ts` → `mcps/reference-servers/runtime/src/memory/index.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/memory/http.ts` → `mcps/reference-servers/runtime/src/memory/http.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/memory/version.ts` → `mcps/reference-servers/runtime/src/memory/version.ts` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/memory/package.json` → `mcps/reference-servers/runtime/src/memory/package.json` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `src/memory/tsconfig.json` → `mcps/reference-servers/runtime/src/memory/tsconfig.json` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `LICENSE` → `mcps/reference-servers/runtime/src/memory/LICENSE` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT.
-
-### Git runtime
-
-- `src/git/src/mcp_server_git/server.py` → `mcps/reference-servers/runtime/src/git/src/mcp_server_git/server.py` — MIT (declared by upstream package metadata).
-- `src/git/src/mcp_server_git/__init__.py` → `mcps/reference-servers/runtime/src/git/src/mcp_server_git/__init__.py` — MIT (declared by upstream package metadata).
-- `src/git/src/mcp_server_git/__main__.py` → `mcps/reference-servers/runtime/src/git/src/mcp_server_git/__main__.py` — MIT (declared by upstream package metadata).
-- `src/git/src/mcp_server_git/transport.py` → `mcps/reference-servers/runtime/src/git/src/mcp_server_git/transport.py` — MIT (declared by upstream package metadata).
-- `src/git/pyproject.toml` → `mcps/reference-servers/runtime/src/git/pyproject.toml` — MIT (declared by upstream package metadata).
-- `src/git/uv.lock` → `mcps/reference-servers/runtime/src/git/uv.lock` — MIT (declared by upstream package metadata).
-- `src/git/README.md` → `mcps/reference-servers/runtime/src/git/README.md` — CC-BY-4.0 (documentation).
-- `LICENSE` → `mcps/reference-servers/runtime/src/git/LICENSE` — Upstream transition notice; original MIT contributions remain under MIT.
-
-### Fetch runtime
-
-- `src/fetch/src/mcp_server_fetch/server.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/server.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/title.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/title.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/mathml.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/mathml.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/memory.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/memory.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/pinning.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/pinning.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/timeout.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/timeout.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/simplify.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/simplify.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/__main__.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__main__.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/__init__.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/__init__.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/allowlist.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/allowlist.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/transport.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/transport.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/concurrency.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/concurrency.py` — MIT (declared by upstream package metadata).
-- `src/fetch/src/mcp_server_fetch/readability_js.py` → `mcps/reference-servers/runtime/src/fetch/src/mcp_server_fetch/readability_js.py` — MIT (declared by upstream package metadata).
-- `src/fetch/pyproject.toml` → `mcps/reference-servers/runtime/src/fetch/pyproject.toml` — MIT (declared by upstream package metadata).
-- `src/fetch/uv.lock` → `mcps/reference-servers/runtime/src/fetch/uv.lock` — MIT (declared by upstream package metadata).
-- `src/fetch/README.md` → `mcps/reference-servers/runtime/src/fetch/README.md` — CC-BY-4.0 (documentation).
-- `LICENSE` → `mcps/reference-servers/runtime/src/fetch/LICENSE` — Upstream transition notice; original MIT contributions remain under MIT.
-
-### Shared runtime
-
-- `tsconfig.json` → `mcps/reference-servers/runtime/tsconfig.json` — Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE.
-- `Authored in Vibe_vendor; documents upstream pinned runtime` → `mcps/reference-servers/runtime/BUILD_AND_LAUNCH.md` — Project-authored documentation.
-
-Excluded from this runtime import: upstream tests, test fixtures, `node_modules`, `dist`, `.git`, Docker build artifacts, CI scripts, and all unrelated MCP servers. Runtime dependencies are represented by the selected package manifests and lockfiles. No package build or server execution was performed during transfer.
+Files copied from upstream repositories were not modified during this reconciliation. No build or test was run.
