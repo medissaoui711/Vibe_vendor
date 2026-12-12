@@ -2406,6 +2406,19 @@
       },
       "license": "Generated dependency lock metadata; dependency licenses are recorded in lock entries",
       "orchestration_stage": "Reproducible installation of the vendored Memory MCP runtime"
+    },
+    {
+      "name": "MCP reference servers IVA-003 test scope",
+      "path": "mcps/reference-servers/TEST_SCOPE.md",
+      "section": "mcps",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "mcps/reference-servers/TEST_SCOPE.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-13"
+      },
+      "license": "Project-authored documentation",
+      "orchestration_stage": "IVA-003 test-scope definition and handoff; execution deferred to IVA-004."
     }
   ],
   "import_batch": {
