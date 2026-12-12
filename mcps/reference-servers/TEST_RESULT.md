@@ -1,109 +1,152 @@
-# MCP Reference Servers — IVA-004 Test Results
+# MCP Reference Servers — IVA-004-B GitHub Actions Test Results
 
-**Execution status:** BLOCKED — tests were not executed  
+**Execution status:** PARTIALLY PASSED — 1 server passed, 3 servers failed  
+**Execution environment:** GitHub Actions, `ubuntu-latest`  
 **Repository:** `medissaoui711/Vibe_vendor`  
 **Scope authority:** `mcps/reference-servers/TEST_SCOPE.md`  
-**Execution date:** 2026-12-13  
-**Repository snapshot inspected:** `main`, tree SHA `266bee55540632c7d8c7178120ab4dff6916ad65`
+**Primary test run:** [GitHub Actions run #1](https://github.com/medissaoui711/Vibe_vendor/actions/runs/49031718165)  
+**Run commit:** `87c136111cf2a89aec0789c2e8079c3b6fb4ef73`  
+**Execution timestamp:** 2026-12-12 22:01 UTC (2026-12-13 01:01 UTC+03)
 
 ## 1. Executive result
 
-IVA-004 was started as an execution attempt, but the isolated runtime could not be prepared. The repository could not be cloned into the execution container because DNS resolution for the public GitHub host failed. The available Node.js runtime is also below the documented minimum for both TypeScript servers.
+The smoke workflow ran on GitHub Actions rather than the earlier local environment. The runner setup and dependency preparation completed successfully:
 
-No MCP server process was started, no MCP initialization or `tools/list` request was sent, and no server tool was invoked. Therefore, all four server outcomes are **BLOCKED / NOT EXECUTED**, not passed and not functional failures. No MCP response snapshots exist; the absence is recorded explicitly rather than fabricating output.
+- `ubuntu-latest` runner provisioned.
+- Node.js 24 setup succeeded.
+- Python 3.12 setup succeeded.
+- uv setup succeeded.
+- Filesystem `npm ci` succeeded.
+- Memory `npm ci` succeeded.
+- Git `uv sync --locked --no-dev` succeeded.
+- Fetch `uv sync --locked --no-dev` succeeded.
+- The smoke harness was created and executed.
 
-## 2. Environment evidence
+**Server outcomes:** Filesystem — FAIL; Memory — FAIL; Git — FAIL; Fetch — PASS.
 
-| Item | Observed value | Required / consequence |
-|---|---|---|
-| Node.js | `v22.16.0` | Filesystem and Memory require Node.js 24+; prerequisite not met |
-| npm | `10.9.2` | Present; does not resolve the Node.js version mismatch |
-| Python | `3.13.5` | Meets Git (3.10+) and Fetch (3.11.5+) minimums |
-| uv | `0.10.0` | Present |
-| Git | `2.47.3` | Present |
-| Repository checkout | Not available in container | `git clone --depth 1 https://github.com/medissaoui711/Vibe_vendor.git /tmp/Vibe_vendor_iva004` failed: `Could not resolve host: github.com` |
+The workflow job concluded **failure** because three required smoke checks did not produce a successful result. This is a real GitHub Actions execution result, not a local preflight result.
 
-The GitHub-connected read-only inspection was able to retrieve the authoritative scope, runtime guide, manifests, registry, sources ledger, and repository tree. That read-only inspection did not stage a local source checkout and is not a substitute for running the servers in the isolated container.
+## 2. Environment and preparation
+
+| Item | GitHub Actions result |
+|---|---|
+| Runner | `ubuntu-latest` |
+| Node.js | 24 — setup succeeded |
+| Python | 3.12 — setup succeeded |
+| uv | Setup succeeded |
+| Filesystem dependencies/build lifecycle | `npm ci` succeeded |
+| Memory dependencies/build lifecycle | `npm ci` succeeded |
+| Git Python environment | `uv sync --locked --no-dev` succeeded |
+| Fetch Python environment | `uv sync --locked --no-dev` succeeded |
+
+No upstream test suite, full test suite, performance test, or security test was run. Only the bounded checks defined in `TEST_SCOPE.md` were attempted.
 
 ## 3. Per-server results
 
 ### 3.1 Filesystem
 
-**Result: BLOCKED — NOT EXECUTED**
+**Result: FAIL**
 
-- Scope-required checks: stdio startup; MCP initialization; `tools/list`; read-only `list_directory` against a temporary fixture.
-- Blocking evidence: Node.js `v22.16.0` is below the documented Node.js 24+ requirement. The repository checkout was also unavailable because GitHub DNS resolution failed.
-- Error: `Node.js 24+ required; available v22.16.0`. Repository staging error: `Could not resolve host: github.com`.
-- MCP response snapshot: **None — server was not started; no protocol response was received.**
-- Safety: no Filesystem tool was invoked; no file or directory was created, written, moved, or deleted by the server.
+- Required scope: stdio startup, MCP initialization, `tools/list`, and read-only `list_directory` against a temporary fixture.
+- The server emitted the startup diagnostic: `Secure MCP Filesystem Server running on stdio`.
+- The test harness recorded: `ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)`.
+- No successful MCP response snapshot was captured in the run artifact/log.
+- No write, append, edit, move, copy, delete, or directory-creation tool was included or invoked by the harness.
+- The temporary fixture was created for the test and cleaned up by the harness.
+
+**Response snapshot:** startup diagnostic above; MCP tool response unavailable because the harness recorded an exception group.
 
 ### 3.2 Memory
 
-**Result: BLOCKED — NOT EXECUTED**
+**Result: FAIL**
 
-- Scope-required checks: stdio startup with a temporary `MEMORY_FILE_PATH`; MCP initialization; `tools/list`; create one synthetic entity; read it back; remove only the temporary memory file.
-- Blocking evidence: Node.js `v22.16.0` is below the documented Node.js 24+ requirement. The repository checkout was also unavailable because GitHub DNS resolution failed.
-- Error: `Node.js 24+ required; available v22.16.0`. Repository staging error: `Could not resolve host: github.com`.
-- MCP response snapshot: **None — server was not started; no protocol response was received.**
-- Safety: no Memory tool was invoked; no real or synthetic memory data was written; no memory file was created or deleted.
+- Required scope: stdio startup with temporary `MEMORY_FILE_PATH`, MCP initialization, `tools/list`, synthetic `create_entities`, read-back using `open_nodes`, and deletion of only the temporary memory file.
+- The server emitted the startup diagnostic: `Knowledge Graph MCP Server running on stdio`.
+- The test harness recorded: `ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)`.
+- No successful MCP response snapshot was captured in the run artifact/log.
+- The test fixture uses only the synthetic entity name `iva004-actions-smoke-entity` and observation `synthetic smoke-test observation; no personal data`.
+- The harness cleanup removes the temporary memory file and its temporary parent directory. No persistent memory path is configured.
+
+**Response snapshot:** startup diagnostic above; MCP tool response unavailable because the harness recorded an exception group.
 
 ### 3.3 Git
 
-**Result: BLOCKED — NOT EXECUTED**
+**Result: FAIL**
 
-- Scope-required checks: create a temporary local Git repository; start with `--repository`; MCP initialization; `tools/list`; read-only `git_status`.
-- Runtime versions: Python `3.13.5`, uv `0.10.0`, and Git `2.47.3` are present and meet the documented version minimums.
-- Blocking evidence: the repository source and its locked Python environment could not be staged in the isolated container because GitHub DNS resolution failed. No dependency synchronization was attempted without the source checkout.
-- Error: `Could not resolve host: github.com`.
-- MCP response snapshot: **None — server was not started; no protocol response was received.**
-- Safety: no Git MCP tool was invoked; no commit, merge, reset, checkout, branch mutation, or remote operation was performed. No temporary repository was created.
+- Required scope: create a temporary local Git repository; start with `--repository`; MCP initialization; `tools/list`; read-only `git_status`.
+- Python 3.12 and the locked Git environment were prepared successfully.
+- The test harness recorded: `ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)`.
+- No successful MCP response snapshot was captured in the run artifact/log.
+- The test harness creates a disposable local repository. It does not invoke commit, merge, reset, checkout, push, or remote operations.
+- The temporary repository is cleaned up after the test.
+
+**Response snapshot:** no successful server/protocol response was captured; the harness recorded the exception group above.
 
 ### 3.4 Fetch
 
-**Result: BLOCKED — NOT EXECUTED**
+**Result: PASS**
 
-- Scope-required checks: stdio startup; MCP initialization; `tools/list` only. Calling the `fetch` tool is expressly excluded.
-- Runtime versions: Python `3.13.5` and uv `0.10.0` meet the documented version minimums.
-- Blocking evidence: the repository source and its locked Python environment could not be staged in the isolated container because GitHub DNS resolution failed. No dependency synchronization was attempted without the source checkout.
-- Error: `Could not resolve host: github.com`.
-- MCP response snapshot: **None — server was not started; no protocol response was received.**
-- Safety: the Fetch MCP tool was not invoked. No live page was requested; no loopback, private, link-local, or metadata IP address was used; no private-IP protection was changed.
+- Required scope: stdio startup, MCP initialization, and `tools/list` only.
+- The harness confirmed that the server advertised the expected `fetch` tool.
+- The `fetch` tool was not invoked.
+
+**Captured response snapshot:**
+
+```json
+{
+  "tools": [
+    "fetch"
+  ]
+}
+```
+
+This confirms process startup and MCP interface discovery only. It does not claim that HTTP retrieval works.
 
 ## 4. Consolidated result matrix
 
-| Server | Result | Observation |
+| Server | GitHub Actions result | Observation |
 |---|---|---|
-| Filesystem | BLOCKED — NOT EXECUTED | Node.js 24+ unavailable (v22.16.0); repository checkout blocked by GitHub DNS failure; no MCP response |
-| Memory | BLOCKED — NOT EXECUTED | Node.js 24+ unavailable (v22.16.0); repository checkout blocked by GitHub DNS failure; no MCP response |
-| Git | BLOCKED — NOT EXECUTED | Python/uv/Git versions meet minimums, but source checkout could not be staged; no MCP response |
-| Fetch | BLOCKED — NOT EXECUTED | Python/uv versions meet minimums, but source checkout could not be staged; Fetch tool was not invoked |
+| Filesystem | FAIL | Server startup diagnostic appeared; harness raised `ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)`; no successful response snapshot |
+| Memory | FAIL | Server startup diagnostic appeared; harness raised the same exception group; no successful response snapshot |
+| Git | FAIL | Harness raised the same exception group; no successful response snapshot |
+| Fetch | PASS | `tools/list` returned the expected `fetch` tool; no Fetch tool invocation |
 
-## 5. Safety and scope compliance
+## 5. Workflow run records
 
-- [x] Used `TEST_SCOPE.md` as the sole test-scope authority.
-- [x] Did not invoke any Filesystem write, append, edit, move, copy, delete, or directory-creation operation.
-- [x] Did not use real data in Memory; no Memory data was written.
-- [x] Did not commit, merge, reset, checkout, or mutate a Git repository.
-- [x] Did not invoke the Fetch `fetch` tool or request a live page.
-- [x] Did not use loopback, private, link-local, or cloud-metadata IP addresses.
-- [x] Did not provide credentials, tokens, or sensitive URLs.
-- [x] Did not weaken Fetch SSRF/private-address protections.
-- [x] Did not run builds, tests, or dependency installation after the environment preflight failed.
-- [x] Did not modify imported runtime source files.
-- [x] Did not start any of IVA-005 or later work.
+### Run #1 — actual smoke execution
 
-## 6. Cleanup
+- URL: https://github.com/medissaoui711/Vibe_vendor/actions/runs/49031718165
+- Conclusion: **failure**
+- All setup/install steps completed successfully.
+- The smoke harness attempted all four server cases.
+- Fetch passed; Filesystem, Memory, and Git failed as recorded above.
+- Structured artifact: `iva-004-mcp-smoke-results` (artifact ID `16641705194`).
 
-No test fixture, temporary Memory file, or temporary Git repository was created because no server test reached the fixture-creation stage. The failed clone did not produce a usable repository checkout. No persistent repository data was changed by the test attempt.
+### Run #2 — diagnostic workflow revision
 
-## 7. Inventory reconciliation
+- URL: https://github.com/medissaoui711/Vibe_vendor/actions/runs/49031813018
+- The workflow revision intended to expose nested exception details was registered as a failed run, but GitHub reported no jobs for that run.
+- No test was executed in run #2, so it is not counted as a server test result.
+- The current workflow file retains the diagnostic exception formatting for a subsequent Actions execution.
 
-One project-authored result document was added:
+## 6. Safety and scope compliance
 
-- `mcps/reference-servers/TEST_RESULT.md`
+- [x] Executed on GitHub Actions `ubuntu-latest`, not the previous local environment.
+- [x] Used Node.js 24.
+- [x] Used the existing Filesystem and Memory `package-lock.json` files with `npm ci`.
+- [x] Used the pinned Python lockfiles with `uv sync --locked --no-dev`.
+- [x] Filesystem coverage was limited to the read-only `list_directory` operation; no filesystem mutation tool was invoked.
+- [x] Memory test data was synthetic and isolated to a temporary `MEMORY_FILE_PATH`.
+- [x] Git was confined to a temporary local repository; no commit, merge, reset, checkout, or remote operation was invoked.
+- [x] Fetch was limited to process startup and `tools/list`; the `fetch` tool was not invoked.
+- [x] No loopback, private, link-local, or cloud-metadata IP address was used.
+- [x] No credentials, tokens, or sensitive URLs were supplied to the servers or test fixtures.
+- [x] No Fetch SSRF/private-address protection was weakened.
+- [x] No imported runtime source file was modified.
+- [x] No IVA-005 or later task was started.
 
-The machine-readable registry and source ledger were updated to include this document. Final inventory verification is recorded in the completion response; the expected repository inventory is 186 tracked files.
+## 7. Final status
 
-## 8. Final status
+IVA-004-B produced one passing server smoke check (Fetch) and three failed server smoke checks (Filesystem, Memory, Git). The current failure evidence for the three servers is the captured exception-group message; the successful MCP response snapshots were not available in run #1. The workflow has been amended to retain nested exception details for a future Actions execution, but run #2 did not create a job and therefore supplied no additional test evidence.
 
-IVA-004 is **documented but not functionally verified**. The four required smoke tests remain unexecuted. A future retry requires an isolated environment with Node.js 24+, the repository source available locally, and the pinned dependencies available for installation. This report makes no claim that any server starts or responds successfully.
+This report does not claim that the three failed servers are functionally broken beyond the recorded test failures. Their failure stage and underlying nested exception remain unresolved. No work outside IVA-004-B is included.
