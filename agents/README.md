@@ -4,6 +4,7 @@
 يحتوي هذا القسم على Agent definitions وملفات system prompts والأدوار المتخصصة التي تصف مسؤوليات الوكلاء وحدود عملهم. يوجد في Vibe Vendor لتجميع نماذج الوكلاء القابلة لإعادة الاستخدام وفصل تعريف الوكيل عن المهارات والأدوات التي قد يستدعيها.
 
 ## ماذا يوجد فيه؟
+- `performance-engineer.md` — وكيل هندسة الأداء المسؤول عن التشخيص، ترتيب الأولويات، تنسيق المختصين، والتحقق من التحسينات.
 - `addyosmani-agent-skills/agents/` — تعريفات Code Reviewer وSecurity Auditor.
 - `centminmod-claude-setup/ux-design-expert.md` — تعريف وكيل خبير UX Design.
 - `crewai/agents-concepts.mdx` — مرجع مفاهيمي لوكلاء CrewAI.
