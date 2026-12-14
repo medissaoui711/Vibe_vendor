@@ -75,6 +75,10 @@ cd Vibe_vendor
 ## المصادر والتراخيص
 التراخيص الأصلية محفوظة في licenses/<source-id>/LICENSE، والسجل الكامل للمصادر والمسارات والنسخ والتراخيص موجود في registry.json وSOURCES.md. يجب مراجعة الترخيص الأصلي لكل أصل قبل استخدامه أو إعادة توزيعه.
 
+## Automated Repository Validation
+- `.github/workflows/validate-performance-engineering.yml` — pull-request and branch validation workflow for the Performance Engineering capability.
+- `scripts/validate_performance_engineering.py` — dependency-free checks for required files, SKILL frontmatter, internal links, and exact Git Tree/Registry/Sources reconciliation.
+
 ## MCP Reference Server Testing
 - [TEST_SCOPE.md](mcps/reference-servers/TEST_SCOPE.md) — نطاق الاختبار والعمليات المسموح بها وحدود السلامة.
 - [TEST_RESULT.md](mcps/reference-servers/TEST_RESULT.md) — نتائج الاختبارات المسجلة والتشخيصات وحالة كل خادم.
