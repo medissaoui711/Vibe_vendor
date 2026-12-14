@@ -4,7 +4,8 @@
 يضم هذا القسم curated Skills وملفات إرشادات قابلة لإعادة الاستخدام، تساعد الوكلاء على تنفيذ مهام متخصصة بخطوات ومعايير واضحة. وجوده في Vibe Vendor يوفّر نقطة اكتشاف موحدة لمهارات التطوير والمراجعة والتحقق بدلاً من إعادة بناء تعليمات العمل لكل مشروع.
 
 ## ماذا يوجد فيه؟
-- `agent-skills/` — مهارات Accessibility Engineering وCode Review and Quality وSpec-Driven Development وTest-Driven Development.
+- `agent-skills/` — مهارات Accessibility Engineering وCode Review and Quality وPerformance Engineering وSpec-Driven Development وTest-Driven Development.
+- `agent-skills/performance-engineering/` — مهارة تدقيق وتحسين الأداء، مع مراجع القياس وقالب التقرير.
 - `crewai/skills-concepts.mdx` — مرجع مفاهيمي حول Skills في CrewAI.
 - `github-mcp-server/` — مهارتا Pull Request Code Review وRepository Health Review.
 - `graphify/graphify/` — مهارة Graphify ومراجعها التشغيلية، بما فيها التحديث والاستعلام والتصدير والتكامل مع GitHub.
