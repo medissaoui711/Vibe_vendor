@@ -1,6 +1,6 @@
 # Performance Audit and Optimization
 
-Run an evidence-based performance audit for the current application or a clearly specified target. Use the `performance-engineer` agent definition and `performance-engineering` skill.
+Run an evidence-based performance audit for the current application or a clearly specified target. Use the `performance-engineer` agent definition in `agents/performance-engineer.md` and the canonical skill at `skills/agent-skills/performance-engineering/SKILL.md`.
 
 ## Usage
 
