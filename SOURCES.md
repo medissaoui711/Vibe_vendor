@@ -1,13 +1,14 @@
 # Vibe_vendor — Complete File-Level Source Ledger
 
-Inventory scope: every tracked Git blob in the repository's `main` tree, including project documentation, registry/ledger metadata, imported reusable assets, and retained license texts.
+Inventory scope: every tracked Git blob in the repository tree at this inventory snapshot, including project documentation, registry/ledger metadata, imported reusable assets, and retained license texts.
 This file is maintained as a one-row-per-file ledger. `registry.json` contains the matching machine-readable path inventory.
 
-Inventory snapshot: 2026-12-14. Expected tracked file count: 193.
+Inventory snapshot: 2026-12-14. Expected tracked file count: 195.
 
 | Repository path | Section | Source repository | Original source file | Pinned commit | Pinned date | License / status |
 |---|---|---|---|---|---|---|
 | .github/workflows/test-mcp-servers.yml | mcps | https://github.com/medissaoui711/Vibe_vendor | .github/workflows/test-mcp-servers.yml | working-tree | 2026-12-13 | Project-authored workflow |
+| .github/workflows/validate-performance-engineering.yml | meta | https://github.com/medissaoui711/Vibe_vendor | .github/workflows/validate-performance-engineering.yml | working-tree | 2026-12-14 | Project-authored workflow |
 | agents/addyosmani-agent-skills/agents/code-reviewer.md | agents | https://github.com/addyosmani/agent-skills | agents/code-reviewer.md | not-recorded-in-historical-ledger | not-recorded | MIT |
 | agents/addyosmani-agent-skills/agents/security-auditor.md | agents | https://github.com/addyosmani/agent-skills | agents/security-auditor.md | not-recorded-in-historical-ledger | not-recorded | MIT |
 | agents/centminmod-claude-setup/ux-design-expert.md | agents | https://github.com/centminmod/my-claude-code-setup | .claude/agents/ux-design-expert.md | not-recorded-in-historical-ledger | not-recorded | MIT |
@@ -160,6 +161,7 @@ Inventory snapshot: 2026-12-14. Expected tracked file count: 193.
 | sandboxes/gvisor/README.md | sandboxes | https://github.com/google/gvisor | examples/sandboxexec/python/README.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
 | sandboxes/gvisor/safe_runner.py | sandboxes | https://github.com/google/gvisor | examples/sandboxexec/python/safe_runner.py | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
 | sandboxes/README.md | sandboxes | https://github.com/medissaoui711/Vibe_vendor | sandboxes/README.md | working-tree | 2026-12-13 | Project-authored |
+| scripts/validate_performance_engineering.py | meta | https://github.com/medissaoui711/Vibe_vendor | scripts/validate_performance_engineering.py | working-tree | 2026-12-14 | Project-authored |
 | settings/centminmod-claude-setup/settings.json | settings | https://github.com/centminmod/my-claude-code-setup | .claude/settings.json | not-recorded-in-historical-ledger | not-recorded | MIT |
 | settings/feiskyer-claude-code-settings/azure-foundry-settings.json | settings | https://github.com/feiskyer/claude-code-settings | settings/azure-foundry-settings.json | not-recorded-in-historical-ledger | not-recorded | MIT |
 | settings/feiskyer-claude-code-settings/openrouter-settings.json | settings | https://github.com/feiskyer/claude-code-settings | settings/openrouter-settings.json | not-recorded-in-historical-ledger | not-recorded | MIT |
@@ -205,6 +207,6 @@ Inventory snapshot: 2026-12-14. Expected tracked file count: 193.
 
 Historical attribution records did not preserve exact upstream commit SHAs or dates for many earlier imports. Those values are explicitly marked `not-recorded-in-historical-ledger`; they have not been guessed. For those entries, the source repository and license are taken from the historical source ledger, and the original source path is recorded only where the historical mapping supports it. `NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER` means the original file path was not specified at file-level in the earlier grouped record.
 
-Project-authored repository metadata and capability files are attributed to this repository and marked `working-tree` at this inventory snapshot.
+Project-authored repository metadata, capability files, and validation tooling are attributed to this repository and marked `working-tree` at this inventory snapshot.
 
 Imported upstream runtime source files were not modified. Two npm package-lock.json files were generated from the pinned upstream monorepo lockfile for the vendored Filesystem and Memory packages. IVA-003 added the project-authored MCP test-scope document. IVA-004-B added the GitHub Actions smoke workflow and recorded its results in TEST_RESULT.md: Fetch passed; Filesystem, Memory and Git failed with a captured ExceptionGroup.
