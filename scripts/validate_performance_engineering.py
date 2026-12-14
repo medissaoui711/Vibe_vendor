@@ -94,7 +94,8 @@ def main() -> int:
             ["git", "ls-tree", "-r", "--name-only", "HEAD"],
             cwd=ROOT, check=True, capture_output=True, text=True,
         ).stdout
-        tracked = {line.strip() for line in tree_output.splitlines() if line.strip()}
+        tracked_list = [line.strip() for line in tree_output.splitlines() if line.strip()]
+        tracked = set(tracked_list)
         registry = json.loads(read_text("registry.json"))
         registry_paths = [item["path"] for item in registry["items"]]
         source_paths = source_ledger_paths(read_text("SOURCES.md"))
@@ -104,7 +105,7 @@ def main() -> int:
 
     check(unique(registry_paths), "Registry paths are unique")
     check(unique(source_paths), "Sources ledger paths are unique")
-    check(unique(sorted(tracked)), "Git tree paths are unique")
+    check(unique(tracked_list), "Git tree paths are unique")
     check(set(registry_paths) == tracked, "Git tree paths exactly match Registry paths")
     check(set(source_paths) == tracked, "Git tree paths exactly match Sources paths")
     check(len(registry_paths) == len(source_paths) == len(tracked),
