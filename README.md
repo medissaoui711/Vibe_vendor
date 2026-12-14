@@ -4,9 +4,9 @@
 Vibe Vendor هو curated repository وregistry منظم يجمع reusable assets لمشاريع AI-assisted software engineering، مثل Skills وAgents وCommands وMCP servers وHooks وPlugins وTemplates وSandboxes. الهدف هو اكتشاف هذه الأصول ومراجعة مصدرها ونسختها وترخيصها قبل إعادة استخدامها، وليس تقديم حزمة واحدة تُثبّت كل محتويات المستودع تلقائياً.
 
 ## ماذا يوجد فيه؟
-- skills/ — مهارات وإرشادات متخصصة للتطوير والمراجعة والتحقق.
-- agents/ — تعريفات الوكلاء والأدوار وملفات system prompts.
-- commands/ — أوامر وإجراءات CLI/Agent قابلة لإعادة الاستخدام.
+- skills/ — مهارات وإرشادات متخصصة للتطوير والمراجعة والتحقق، ومنها Performance Engineering.
+- agents/ — تعريفات الوكلاء والأدوار وملفات system prompts، ومنها Performance Engineer.
+- commands/ — أوامر وإجراءات CLI/Agent قابلة لإعادة الاستخدام، ومنها Performance Audit.
 - mcps/ — MCP servers وملفات إعدادها وRuntime sources ووثائق الاختبار.
 - settings/ — ملفات configuration مرجعية للأدوات والمنصات.
 - hooks/ — Hooks مرتبطة بأحداث دورة حياة الأدوات.
@@ -18,6 +18,7 @@ Vibe Vendor هو curated repository وregistry منظم يجمع reusable assets
 - registry.json — سجل عناصر المستودع وبياناتها الوصفية.
 - SOURCES.md — سجل المصادر والمسارات الأصلية والوجهات وملاحظات التراخيص.
 - IMPORT_INTEGRITY_AUDIT.md — تقرير تدقيق سلامة الاستيراد.
+- [PERFORMANCE_ENGINEERING_CAPABILITY.md](PERFORMANCE_ENGINEERING_CAPABILITY.md) — مواصفات قدرة هندسة الأداء، متطلباتها، حدودها، ومعايير قبولها.
 - mcps/reference-servers/TEST_SCOPE.md — النطاق المحدد لاختبارات MCP smoke tests.
 - mcps/reference-servers/TEST_RESULT.md — نتائج التشغيل الفعلية وسجل التشخيص والاختبار.
 
@@ -73,6 +74,10 @@ cd Vibe_vendor
 
 ## المصادر والتراخيص
 التراخيص الأصلية محفوظة في licenses/<source-id>/LICENSE، والسجل الكامل للمصادر والمسارات والنسخ والتراخيص موجود في registry.json وSOURCES.md. يجب مراجعة الترخيص الأصلي لكل أصل قبل استخدامه أو إعادة توزيعه.
+
+## Automated Repository Validation
+- `.github/workflows/validate-performance-engineering.yml` — pull-request and branch validation workflow for the Performance Engineering capability.
+- `scripts/validate_performance_engineering.py` — dependency-free checks for required files, SKILL frontmatter, internal links, and exact Git Tree/Registry/Sources reconciliation.
 
 ## MCP Reference Server Testing
 - [TEST_SCOPE.md](mcps/reference-servers/TEST_SCOPE.md) — نطاق الاختبار والعمليات المسموح بها وحدود السلامة.

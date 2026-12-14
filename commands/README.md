@@ -4,6 +4,7 @@
 يجمع هذا القسم Command definitions والملفات التي تمثل أوامر قابلة للاستدعاء أو إجراءات CLI/Agent متكررة. وجوده في Vibe Vendor يتيح اكتشاف الأوامر وإعادة استخدامها مع الحفاظ على فصلها عن تعريفات الوكلاء والمهارات.
 
 ## ماذا يوجد فيه؟
+- `performance-audit.md` — سير عمل تدقيق الأداء وخطة التحسين والتحقق.
 - `addyosmani-agent-skills/commands/review.toml` — تعريف أمر مراجعة.
 - `addyosmani-agent-skills/commands/test.toml` — تعريف أمر تشغيل الاختبارات.
 - `centminmod-claude-setup/security-audit.md` — إجراء أمر/وصفة تدقيق أمني.

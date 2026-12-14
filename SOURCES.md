@@ -1,20 +1,22 @@
 # Vibe_vendor — Complete File-Level Source Ledger
 
-Inventory scope: every tracked Git blob in the repository's `main` tree, including project documentation, registry/ledger metadata, imported reusable assets, and retained license texts.
+Inventory scope: every tracked Git blob in the repository tree at this inventory snapshot, including project documentation, registry/ledger metadata, imported reusable assets, and retained license texts.
 This file is maintained as a one-row-per-file ledger. `registry.json` contains the matching machine-readable path inventory.
 
-Inventory snapshot: 2026-12-13. Expected tracked file count: 187.
+Inventory snapshot: 2026-12-14. Expected tracked file count: 195.
 
 | Repository path | Section | Source repository | Original source file | Pinned commit | Pinned date | License / status |
 |---|---|---|---|---|---|---|
 | .github/workflows/test-mcp-servers.yml | mcps | https://github.com/medissaoui711/Vibe_vendor | .github/workflows/test-mcp-servers.yml | working-tree | 2026-12-13 | Project-authored workflow |
+| .github/workflows/validate-performance-engineering.yml | meta | https://github.com/medissaoui711/Vibe_vendor | .github/workflows/validate-performance-engineering.yml | working-tree | 2026-12-14 | Project-authored workflow |
 | agents/addyosmani-agent-skills/agents/code-reviewer.md | agents | https://github.com/addyosmani/agent-skills | agents/code-reviewer.md | not-recorded-in-historical-ledger | not-recorded | MIT |
 | agents/addyosmani-agent-skills/agents/security-auditor.md | agents | https://github.com/addyosmani/agent-skills | agents/security-auditor.md | not-recorded-in-historical-ledger | not-recorded | MIT |
 | agents/centminmod-claude-setup/ux-design-expert.md | agents | https://github.com/centminmod/my-claude-code-setup | .claude/agents/ux-design-expert.md | not-recorded-in-historical-ledger | not-recorded | MIT |
 | agents/crewai/agents-concepts.mdx | agents | https://github.com/crewAIInc/crewAI | docs/edge/en/concepts/agents-concepts.mdx | not-recorded-in-historical-ledger | not-recorded | MIT-style license; original retained |
 | agents/davila7-claude-code-templates/build-checker.md | agents | https://github.com/davila7/claude-code-templates | .claude/agents/build-checker.md | not-recorded-in-historical-ledger | not-recorded | MIT |
 | agents/feiskyer-claude-code-settings/pr-reviewer.md | agents | https://github.com/feiskyer/claude-code-settings | agents/pr-reviewer.md | not-recorded-in-historical-ledger | not-recorded | MIT |
-| agents/README.md | agents | https://github.com/medissaoui711/Vibe_vendor | agents/README.md | working-tree | 2026-12-13 | Project-authored |
+| agents/performance-engineer.md | agents | https://github.com/medissaoui711/Vibe_vendor | agents/performance-engineer.md | working-tree | 2026-12-14 | Project-authored |
+| agents/README.md | agents | https://github.com/medissaoui711/Vibe_vendor | agents/README.md | working-tree | 2026-12-14 | Project-authored |
 | agents/strix/README.md | agents | https://github.com/usestrix/strix | README.md | 0ac7e0ee646a00a29edbd771ef265141e39dc207 | 2026-12-11 | Apache-2.0 |
 | agents/strix/system_prompt.jinja | agents | https://github.com/usestrix/strix | strix/agents/prompts/system_prompt.jinja | 0ac7e0ee646a00a29edbd771ef265141e39dc207 | 2026-12-11 | Apache-2.0 |
 | agents/voltagent-subagents/agent-organizer.md | agents | https://github.com/VoltAgent/awesome-claude-code-subagents | categories/09-meta-orchestration/agent-organizer.md | not-recorded-in-historical-ledger | not-recorded | MIT |
@@ -26,7 +28,8 @@ Inventory snapshot: 2026-12-13. Expected tracked file count: 187.
 | commands/addyosmani-agent-skills/commands/test.toml | commands | https://github.com/addyosmani/agent-skills | commands/test.toml | not-recorded-in-historical-ledger | not-recorded | MIT |
 | commands/centminmod-claude-setup/security-audit.md | commands | https://github.com/centminmod/my-claude-code-setup | .claude/commands/security/security-audit.md | not-recorded-in-historical-ledger | not-recorded | MIT |
 | commands/davila7-claude-code-templates/lint.md | commands | https://github.com/davila7/claude-code-templates | .claude/commands/lint.md | not-recorded-in-historical-ledger | not-recorded | MIT |
-| commands/README.md | commands | https://github.com/medissaoui711/Vibe_vendor | commands/README.md | working-tree | 2026-12-13 | Project-authored |
+| commands/performance-audit.md | commands | https://github.com/medissaoui711/Vibe_vendor | commands/performance-audit.md | working-tree | 2026-12-14 | Project-authored |
+| commands/README.md | commands | https://github.com/medissaoui711/Vibe_vendor | commands/README.md | working-tree | 2026-12-14 | Project-authored |
 | hooks/karanb192-claude-code-hooks/block-dangerous-commands/block-dangerous-commands.js | hooks | https://github.com/karanb192/claude-code-hooks | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
 | hooks/karanb192-claude-code-hooks/block-dangerous-commands/hooks.json | hooks | https://github.com/karanb192/claude-code-hooks | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
 | hooks/karanb192-claude-code-hooks/block-dangerous-commands/plugin.json | hooks | https://github.com/karanb192/claude-code-hooks | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
@@ -78,8 +81,6 @@ Inventory snapshot: 2026-12-13. Expected tracked file count: 187.
 | mcps/graphify/README.md | mcps | https://github.com/Graphify-Labs/graphify | README.md | 464e551a0dea57f821965c5b2085ab0aa99dfc53 | 2026-12-12 | Apache-2.0 (repository; legacy portions may remain MIT) |
 | mcps/playwright-mcp/README.md | mcps | https://github.com/microsoft/playwright-mcp | README.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
 | mcps/README.md | mcps | https://github.com/medissaoui711/Vibe_vendor | mcps/README.md | working-tree | 2026-12-13 | Project-authored |
-| mcps/reference-servers/TEST_SCOPE.md | mcps | https://github.com/medissaoui711/Vibe_vendor | mcps/reference-servers/TEST_SCOPE.md | working-tree | 2026-12-13 | Project-authored documentation |
-| mcps/reference-servers/TEST_RESULT.md | mcps | https://github.com/medissaoui711/Vibe_vendor | mcps/reference-servers/TEST_RESULT.md | working-tree | 2026-12-13 | Project-authored documentation |
 | mcps/reference-servers/fetch/MCP_CONFIGURATION.md | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT |
 | mcps/reference-servers/fetch/README.md | mcps | https://github.com/modelcontextprotocol/servers | src/fetch/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | MIT |
 | mcps/reference-servers/filesystem/MCP_CONFIGURATION.md | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/README.md | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | CC-BY-4.0 (documentation) |
@@ -112,8 +113,8 @@ Inventory snapshot: 2026-12-13. Expected tracked file count: 187.
 | mcps/reference-servers/runtime/src/filesystem/index.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/index.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/filesystem/lib.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/lib.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/filesystem/LICENSE | mcps | https://github.com/modelcontextprotocol/servers | LICENSE | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT |
-| mcps/reference-servers/runtime/src/filesystem/package.json | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/package.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/filesystem/package-lock.json | mcps | https://github.com/modelcontextprotocol/servers | package-lock.json (dependency graph subset for src/filesystem) | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Generated lock metadata; dependency licenses are recorded in lock entries |
+| mcps/reference-servers/runtime/src/filesystem/package.json | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/package.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/filesystem/path-utils.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/path-utils.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/filesystem/path-validation.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/path-validation.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/filesystem/pinned-directory.ts | mcps | https://github.com/modelcontextprotocol/servers | src/filesystem/pinned-directory.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
@@ -133,12 +134,15 @@ Inventory snapshot: 2026-12-13. Expected tracked file count: 187.
 | mcps/reference-servers/runtime/src/memory/http.ts | mcps | https://github.com/modelcontextprotocol/servers | src/memory/http.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/memory/index.ts | mcps | https://github.com/modelcontextprotocol/servers | src/memory/index.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/memory/LICENSE | mcps | https://github.com/modelcontextprotocol/servers | LICENSE | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT |
-| mcps/reference-servers/runtime/src/memory/package.json | mcps | https://github.com/modelcontextprotocol/servers | src/memory/package.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/memory/package-lock.json | mcps | https://github.com/modelcontextprotocol/servers | package-lock.json (dependency graph subset for src/memory) | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Generated lock metadata; dependency licenses are recorded in lock entries |
+| mcps/reference-servers/runtime/src/memory/package.json | mcps | https://github.com/modelcontextprotocol/servers | src/memory/package.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/memory/tsconfig.json | mcps | https://github.com/modelcontextprotocol/servers | src/memory/tsconfig.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/src/memory/version.ts | mcps | https://github.com/modelcontextprotocol/servers | src/memory/version.ts | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
 | mcps/reference-servers/runtime/tsconfig.json | mcps | https://github.com/modelcontextprotocol/servers | tsconfig.json | 172e0d52ae4add9ce7bbade3bfa842fce34157ce | 2026-12-11 | Apache-2.0 for new code; earlier unrelicensed contributions remain MIT per upstream LICENSE |
+| mcps/reference-servers/TEST_RESULT.md | mcps | https://github.com/medissaoui711/Vibe_vendor | mcps/reference-servers/TEST_RESULT.md | working-tree | 2026-12-13 | Project-authored documentation |
+| mcps/reference-servers/TEST_SCOPE.md | mcps | https://github.com/medissaoui711/Vibe_vendor | mcps/reference-servers/TEST_SCOPE.md | working-tree | 2026-12-13 | Project-authored documentation |
 | mods/README.md | mods | https://github.com/medissaoui711/Vibe_vendor | mods/README.md | working-tree | 2026-12-13 | Project-authored |
+| PERFORMANCE_ENGINEERING_CAPABILITY.md | meta | https://github.com/medissaoui711/Vibe_vendor | PERFORMANCE_ENGINEERING_CAPABILITY.md | working-tree | 2026-12-14 | Project-authored |
 | plugins/anthropic-official/discord/plugin.json | plugins | https://github.com/anthropics/claude-plugins-official | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
 | plugins/anthropic-official/discord/README.md | plugins | https://github.com/anthropics/claude-plugins-official | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
 | plugins/anthropic-official/discord/skills/access/SKILL.md | plugins | https://github.com/anthropics/claude-plugins-official | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
@@ -150,19 +154,23 @@ Inventory snapshot: 2026-12-13. Expected tracked file count: 187.
 | plugins/gptaku/core/README.md | plugins | https://github.com/fivetaku/gptaku_plugins | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
 | plugins/gptaku/core/skills/setup/SKILL.md | plugins | https://github.com/fivetaku/gptaku_plugins | NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER | not-recorded-in-historical-ledger | not-recorded | MIT |
 | plugins/README.md | plugins | https://github.com/medissaoui711/Vibe_vendor | plugins/README.md | working-tree | 2026-12-13 | Project-authored |
-| README.md | meta | https://github.com/medissaoui711/Vibe_vendor | README.md | working-tree | 2026-12-13 | Project-authored |
-| registry.json | meta | https://github.com/medissaoui711/Vibe_vendor | registry.json | working-tree | 2026-12-13 | Project-authored |
+| README.md | meta | https://github.com/medissaoui711/Vibe_vendor | README.md | working-tree | 2026-12-14 | Project-authored |
+| registry.json | meta | https://github.com/medissaoui711/Vibe_vendor | registry.json | working-tree | 2026-12-14 | Project-authored |
 | sandboxes/e2b/cli-README.md | sandboxes | https://github.com/e2b-dev/E2B | packages/cli/README.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
 | sandboxes/firecracker/nitro-sandboxes.md | sandboxes | https://github.com/firecracker-microvm/firecracker | docs/nitro-sandboxes/README.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
 | sandboxes/gvisor/README.md | sandboxes | https://github.com/google/gvisor | examples/sandboxexec/python/README.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
 | sandboxes/gvisor/safe_runner.py | sandboxes | https://github.com/google/gvisor | examples/sandboxexec/python/safe_runner.py | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
 | sandboxes/README.md | sandboxes | https://github.com/medissaoui711/Vibe_vendor | sandboxes/README.md | working-tree | 2026-12-13 | Project-authored |
+| scripts/validate_performance_engineering.py | meta | https://github.com/medissaoui711/Vibe_vendor | scripts/validate_performance_engineering.py | working-tree | 2026-12-14 | Project-authored |
 | settings/centminmod-claude-setup/settings.json | settings | https://github.com/centminmod/my-claude-code-setup | .claude/settings.json | not-recorded-in-historical-ledger | not-recorded | MIT |
 | settings/feiskyer-claude-code-settings/azure-foundry-settings.json | settings | https://github.com/feiskyer/claude-code-settings | settings/azure-foundry-settings.json | not-recorded-in-historical-ledger | not-recorded | MIT |
 | settings/feiskyer-claude-code-settings/openrouter-settings.json | settings | https://github.com/feiskyer/claude-code-settings | settings/openrouter-settings.json | not-recorded-in-historical-ledger | not-recorded | MIT |
 | settings/README.md | settings | https://github.com/medissaoui711/Vibe_vendor | settings/README.md | working-tree | 2026-12-13 | Project-authored |
 | skills/agent-skills/accessibility-engineering/SKILL.md | skills | https://github.com/addyosmani/agent-skills | skills/accessibility-engineering/SKILL.md | 57d90c8b288b6d87787e6451f24af6e095ef4488 | 2026-12-03 | MIT |
 | skills/agent-skills/code-review-and-quality/SKILL.md | skills | https://github.com/addyosmani/agent-skills | skills/code-review-and-quality/SKILL.md | 57d90c8b288b6d87787e6451f24af6e095ef4488 | 2026-12-03 | MIT |
+| skills/agent-skills/performance-engineering/references/performance-metrics.md | skills | https://github.com/medissaoui711/Vibe_vendor | skills/agent-skills/performance-engineering/references/performance-metrics.md | working-tree | 2026-12-14 | Project-authored |
+| skills/agent-skills/performance-engineering/references/performance-report-template.md | skills | https://github.com/medissaoui711/Vibe_vendor | skills/agent-skills/performance-engineering/references/performance-report-template.md | working-tree | 2026-12-14 | Project-authored |
+| skills/agent-skills/performance-engineering/SKILL.md | skills | https://github.com/medissaoui711/Vibe_vendor | skills/agent-skills/performance-engineering/SKILL.md | working-tree | 2026-12-14 | Project-authored |
 | skills/agent-skills/spec-driven-development/SKILL.md | skills | https://github.com/addyosmani/agent-skills | skills/spec-driven-development/SKILL.md | 57d90c8b288b6d87787e6451f24af6e095ef4488 | 2026-12-03 | MIT |
 | skills/agent-skills/test-driven-development/SKILL.md | skills | https://github.com/addyosmani/agent-skills | skills/test-driven-development/SKILL.md | 57d90c8b288b6d87787e6451f24af6e095ef4488 | 2026-12-03 | MIT |
 | skills/crewai/skills-concepts.mdx | skills | https://github.com/crewAIInc/crewAI | docs/edge/en/concepts/skills-concepts.mdx | not-recorded-in-historical-ledger | not-recorded | MIT-style license; original retained |
@@ -184,10 +192,10 @@ Inventory snapshot: 2026-12-13. Expected tracked file count: 187.
 | skills/obra-superpowers/test-driven-development/SKILL.md | skills | https://github.com/obra/superpowers | skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
 | skills/obra-superpowers/verification-before-completion/SKILL.md | skills | https://github.com/obra/superpowers | skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
 | skills/obra-superpowers/writing-plans/SKILL.md | skills | https://github.com/obra/superpowers | skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | MIT |
-| skills/README.md | skills | https://github.com/medissaoui711/Vibe_vendor | skills/README.md | working-tree | 2026-12-13 | Project-authored |
+| skills/README.md | skills | https://github.com/medissaoui711/Vibe_vendor | skills/README.md | working-tree | 2026-12-14 | Project-authored |
 | skills/strix/api-security-testing/SKILL.md | skills | https://github.com/usestrix/strix | skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
 | skills/strix/owasp-top-10-testing/SKILL.md | skills | https://github.com/usestrix/strix | skills/SKILL.md | not-recorded-in-historical-ledger | not-recorded | Apache-2.0 |
-| SOURCES.md | meta | https://github.com/medissaoui711/Vibe_vendor | SOURCES.md | working-tree | 2026-12-13 | Project-authored |
+| SOURCES.md | meta | https://github.com/medissaoui711/Vibe_vendor | SOURCES.md | working-tree | 2026-12-14 | Project-authored |
 | templates/create-t3-app/eslint.base.js | templates | https://github.com/t3-oss/create-t3-app | cli/template/eslint.base.js | not-recorded-in-historical-ledger | not-recorded | MIT |
 | templates/create-t3-app/next.config.js | templates | https://github.com/t3-oss/create-t3-app | cli/template/next.config.js | not-recorded-in-historical-ledger | not-recorded | MIT |
 | templates/create-t3-app/package.json | templates | https://github.com/t3-oss/create-t3-app | cli/template/package.json | not-recorded-in-historical-ledger | not-recorded | MIT |
@@ -199,6 +207,6 @@ Inventory snapshot: 2026-12-13. Expected tracked file count: 187.
 
 Historical attribution records did not preserve exact upstream commit SHAs or dates for many earlier imports. Those values are explicitly marked `not-recorded-in-historical-ledger`; they have not been guessed. For those entries, the source repository and license are taken from the historical source ledger, and the original source path is recorded only where the historical mapping supports it. `NOT_INDIVIDUALLY_RECORDED_IN_HISTORICAL_LEDGER` means the original file path was not specified at file-level in the earlier grouped record.
 
-Project-authored repository metadata files are attributed to this repository and marked `working-tree` at this inventory snapshot.
+Project-authored repository metadata, capability files, and validation tooling are attributed to this repository and marked `working-tree` at this inventory snapshot.
 
 Imported upstream runtime source files were not modified. Two npm package-lock.json files were generated from the pinned upstream monorepo lockfile for the vendored Filesystem and Memory packages. IVA-003 added the project-authored MCP test-scope document. IVA-004-B added the GitHub Actions smoke workflow and recorded its results in TEST_RESULT.md: Fetch passed; Filesystem, Memory and Git failed with a captured ExceptionGroup.

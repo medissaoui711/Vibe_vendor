@@ -29,6 +29,19 @@
       "orchestration_stage": "IVA-004-B isolated GitHub Actions smoke execution for Filesystem, Memory, Git and Fetch within TEST_SCOPE.md."
     },
     {
+      "name": "Performance Engineering PR Validation Workflow",
+      "path": ".github/workflows/validate-performance-engineering.yml",
+      "section": "meta",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": ".github/workflows/validate-performance-engineering.yml",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-14"
+      },
+      "license": "Project-authored workflow",
+      "orchestration_stage": "Pull-request CI for Performance Engineering asset integrity, frontmatter, references, and repository inventory reconciliation."
+    },
+    {
       "name": "Code Reviewer",
       "path": "agents/addyosmani-agent-skills/agents/code-reviewer.md",
       "section": "agents",
@@ -107,6 +120,19 @@
       "orchestration_stage": "Curated agents reference asset; see source attribution ledger"
     },
     {
+      "name": "Performance Engineer",
+      "path": "agents/performance-engineer.md",
+      "section": "agents",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "agents/performance-engineer.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-14"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Project-authored specialist agent definition for performance diagnosis and validation."
+    },
+    {
       "name": "README",
       "path": "agents/README.md",
       "section": "agents",
@@ -114,7 +140,7 @@
       "source_file": "agents/README.md",
       "version": {
         "commit": "working-tree",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
       },
       "license": "Project-authored",
       "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
@@ -263,6 +289,19 @@
       "orchestration_stage": "Curated commands reference asset; see source attribution ledger"
     },
     {
+      "name": "Performance Audit Command",
+      "path": "commands/performance-audit.md",
+      "section": "commands",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "commands/performance-audit.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-14"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Project-authored invocable performance audit and optimization workflow."
+    },
+    {
       "name": "README",
       "path": "commands/README.md",
       "section": "commands",
@@ -270,7 +309,7 @@
       "source_file": "commands/README.md",
       "version": {
         "commit": "working-tree",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
       },
       "license": "Project-authored",
       "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
@@ -1732,6 +1771,19 @@
       "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
     },
     {
+      "name": "Performance Engineering Capability Specification",
+      "path": "PERFORMANCE_ENGINEERING_CAPABILITY.md",
+      "section": "meta",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "PERFORMANCE_ENGINEERING_CAPABILITY.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-14"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Project-authored capability specification; reusable agent/skill/command contract and acceptance criteria."
+    },
+    {
       "name": "Plugin",
       "path": "plugins/anthropic-official/discord/plugin.json",
       "section": "plugins",
@@ -1882,7 +1934,7 @@
       "source_file": "README.md",
       "version": {
         "commit": "working-tree",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
       },
       "license": "Project-authored",
       "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
@@ -1895,7 +1947,7 @@
       "source_file": "registry.json",
       "version": {
         "commit": "working-tree",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
       },
       "license": "Project-authored",
       "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
@@ -1964,6 +2016,19 @@
       },
       "license": "Project-authored",
       "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "Performance Engineering Repository Validator",
+      "path": "scripts/validate_performance_engineering.py",
+      "section": "meta",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "scripts/validate_performance_engineering.py",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-14"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Dependency-free validation of Performance Engineering capability files, Markdown links, Registry, Sources, and Git tree."
     },
     {
       "name": "Settings",
@@ -2042,6 +2107,45 @@
       },
       "license": "MIT",
       "orchestration_stage": "Quality gates, pre-merge review and release readiness"
+    },
+    {
+      "name": "Performance Metrics Reference",
+      "path": "skills/agent-skills/performance-engineering/references/performance-metrics.md",
+      "section": "skills",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "skills/agent-skills/performance-engineering/references/performance-metrics.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-14"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Project-authored performance metrics, measurement, and comparison guidance."
+    },
+    {
+      "name": "Performance Report Template",
+      "path": "skills/agent-skills/performance-engineering/references/performance-report-template.md",
+      "section": "skills",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "skills/agent-skills/performance-engineering/references/performance-report-template.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-14"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Project-authored audit and optimization report template."
+    },
+    {
+      "name": "Performance Engineering Skill",
+      "path": "skills/agent-skills/performance-engineering/SKILL.md",
+      "section": "skills",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "skills/agent-skills/performance-engineering/SKILL.md",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-14"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Project-authored evidence-based performance engineering workflow."
     },
     {
       "name": "Spec-Driven Development",
@@ -2324,7 +2428,7 @@
       "source_file": "skills/README.md",
       "version": {
         "commit": "working-tree",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
       },
       "license": "Project-authored",
       "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
@@ -2363,7 +2467,7 @@
       "source_file": "SOURCES.md",
       "version": {
         "commit": "working-tree",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
       },
       "license": "Project-authored",
       "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
