@@ -29,6 +29,19 @@
       "orchestration_stage": "IVA-004-B isolated GitHub Actions smoke execution for Filesystem, Memory, Git and Fetch within TEST_SCOPE.md."
     },
     {
+      "name": "Performance Engineering PR Validation Workflow",
+      "path": ".github/workflows/validate-performance-engineering.yml",
+      "section": "meta",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": ".github/workflows/validate-performance-engineering.yml",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-14"
+      },
+      "license": "Project-authored workflow",
+      "orchestration_stage": "Pull-request CI for Performance Engineering asset integrity, frontmatter, references, and repository inventory reconciliation."
+    },
+    {
       "name": "Code Reviewer",
       "path": "agents/addyosmani-agent-skills/agents/code-reviewer.md",
       "section": "agents",
@@ -2003,6 +2016,19 @@
       },
       "license": "Project-authored",
       "orchestration_stage": "Repository catalog, attribution and maintenance documentation"
+    },
+    {
+      "name": "Performance Engineering Repository Validator",
+      "path": "scripts/validate_performance_engineering.py",
+      "section": "meta",
+      "source_repository": "https://github.com/medissaoui711/Vibe_vendor",
+      "source_file": "scripts/validate_performance_engineering.py",
+      "version": {
+        "commit": "working-tree",
+        "date": "2026-12-14"
+      },
+      "license": "Project-authored",
+      "orchestration_stage": "Dependency-free validation of Performance Engineering capability files, Markdown links, Registry, Sources, and Git tree."
     },
     {
       "name": "Settings",
